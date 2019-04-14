@@ -2,7 +2,8 @@
 
 ## Getting started
 * [[Install guide]]
-* [[FAQs and common issues]]
+* [[FAQs]]
+* [[Troubleshooting]]
 
 ## Content
 _TODO_
