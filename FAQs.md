@@ -3,15 +3,17 @@
 This page answers some common questions about Stardew Valley Expanded (SVE).
 
 ## Contents
-* [General FAQs](#general-faqs)
+* [General](#general)
   * [How do I install SVE?](#how-do-i-install-sve)
   * [Will SVE be updated for Stardew Valley 1.4?](#will-sve-be-updated-for-stardew-valley-14)
   * [Does SVE work in multiplayer?](#does-sve-work-in-multiplayer)
   * [Does SVE work with Longevity?](#does-sve-work-with-longevity)
+  * [Can you make SVE compatible with mod X?](#can-you-make-sve-compatible-with-mod-x)
+* [Content](#content)
   * [Where are Sophia, Andy, Susan, and the Jenkins'?](#where-are-sophia-andy-susan-and-the-jenkins)
 * [Something went wrong!](#something-went-wrong)
 
-## General questions
+## General
 ### How do I install SVE?
 See the [[install guide]].
 
@@ -24,8 +26,22 @@ Yes, as long as you build cabins first on the Immersive Farm 2 Remastered map.
 ### Does SVE work with Longevity?
 Yep!
 
+### Can you make SVE compatible with mod X?
+I plan to make compatibility patches for several mods, and authors are welcome to create their own compatibility patches. See [[Troubleshooting#incompatible mods]] for a list of specifically incompatible mods.
+
+## Content
 ### Where are Sophia, Andy, Susan, and the Jenkins'?
 Those NPCs will be added in a future version of SVE.
+
+### How do I get to the Lost Woods map?
+I didn’t include any details on the Lost Woods because it’s a secret map. You will need to explore the world and discover this map for yourself! Trust me, it will be well worth it. 
+ Why aren’t you showing the Desert map?”
+Spoiler:  Show
+
+As for the desert map, I felt like showing this map, along with several others (particularly the festival maps), would reveal too much information on their design. You will need to experience these maps in-game to see them.
+
+### I have some suggestions!
+I'm completely open to suggestions and feedback! I made this mod not just for me, but for the Stardew Valley community. Feel free to post suggestions on the mod page.
 
 ## Something went wrong!
 See [[Troubleshooting]] for help.
