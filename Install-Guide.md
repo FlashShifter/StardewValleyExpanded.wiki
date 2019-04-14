@@ -10,7 +10,7 @@ Be aware of the following:
 4. **On MacOS, you need to copy the files into their respective folders.** Don't try to merge entire folders, since MacOS will delete files.
 
 ## Part I: install prerequisites
-1. Install ''all'' of these mods:
+1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
@@ -26,7 +26,7 @@ Be aware of the following:
 ## Part II: install the base mod
 1. Find your [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
-3. The download contains two folders: `Content` and `Mods`. Copy everything '''inside''' those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
+3. The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
 
 ## Part III: install compatibility files
 ### Immersive Farm 2
