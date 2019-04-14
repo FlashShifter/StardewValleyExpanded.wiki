@@ -16,6 +16,7 @@ This page provides answers for common questions and issues.
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
+  * [Advanced Location Loader (ALL) crashes](#advanced-location-loader-crashes)
 
 ## General FAQs
 ### Will SVE be updated for Stardew Valley 1.4?
@@ -53,3 +54,6 @@ Make sure you install the Starblue Valley compatibility files.
 
 ### Custom greenhouse building not showing up / can enter broken greenhouse
 In order to move the greenhouse to a new area, the warp location needed to be changed. Unfortunately, the greenhouse asset itself can't be moved as it is hard coded in the game, so a custom tile sheet is required to place the greenhouse building in a different area. This is also the reason why there are two versions of the tile sheet, one with the greenhouse fixed and the other being broken. I have plans to make multiple custom tile sheets that will include different greenhouses, but I need to ask permission from multiple mod authors to use their assets. As for being able to enter the greenhouse, although it's still destroyed, the code that prevents the player from entering the greenhouse is hard coded to a specific tile, where the greenhouse originally is placed. Because of this, you can enter the greenhouse before it's fixed. You can just simply not enter the greenhouse until you fix it via Joja or Community Center.
+
+### Advanced Location Loader Crashes
+Advanced Location Loader (ALL) will sometimes crash stating "It failed in the GameLoop.DayStarted Event" or an "Object reference can't be found". This is a current limitation with ALL. These crashes and error occur randomly. ALL doesn't always crash and it is very rare. A temporary fix is to simply restart your game. When ALL 2.0 is released in the future, all custom location loading will be fixed. Until then, you will have to bear with me as my hands are tied in this regard.
