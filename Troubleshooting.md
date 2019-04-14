@@ -3,6 +3,9 @@
 This page helps with common issues. See [[Home]] for the install guide, FAQs, etc.
 
 ## Contents
+* [Basics](#basics)
+  * [Known bugs](#known-bugs)
+  * [Incompatible mods](#incompatible-mods)
 * [Common issues](#common-issues)
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
   * [Conflict with another mod that changes maps](#conflict-with-another-mod-that-changes-maps)
@@ -12,6 +15,14 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
   * [Advanced Location Loader (ALL) crashes](#advanced-location-loader-crashes)
+
+## Basics
+### Known bugs
+* Advanced Location Loader (ALL) may rarely and randomly crash with a _failed in the GameLoop.DayStarted event_ or _object reference can't be found_ error. This is a bug fixed in the upcoming Advanced Location Loader 2.0. For now you can just restart your game to fix it.
+* Advanced Location Loader instantly respawns debris and trees on custom maps after you close the game. This is a bug fixed in the upcoming Advanced Location Loader 2.0. Until that's fixed, the extra crop field in the Town East map is closed off.
+
+### Incompatible mods
+**Any mods that patch these maps are incompatible:** Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
 ## Common issues
 ### No trees/grass, or bushes are glitched
