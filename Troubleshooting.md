@@ -22,6 +22,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 ### Known bugs
 * Advanced Location Loader (ALL) may rarely and randomly crash with a _failed in the GameLoop.DayStarted event_ or _object reference can't be found_ error. This is a bug fixed in the upcoming Advanced Location Loader 2.0. For now you can just restart your game to fix it.
 * Advanced Location Loader instantly respawns debris and trees on custom maps after you close the game. This is a bug fixed in the upcoming Advanced Location Loader 2.0. Until that's fixed, the extra crop field in the Town East map is closed off.
+* When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
 **Any mods that patch these maps are incompatible:** Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
