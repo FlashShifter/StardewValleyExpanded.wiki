@@ -6,6 +6,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * [Basics](#basics)
   * [Known bugs](#known-bugs)
   * [Incompatible mods](#incompatible-mods)
+  * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
   * [Conflict with another mod that changes maps](#conflict-with-another-mod-that-changes-maps)
@@ -15,6 +16,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
   * [Advanced Location Loader crashes](#advanced-location-loader-crashes)
+* [Ask for help](#ask-for-help)
 
 ## Basics
 ### Known bugs
@@ -23,6 +25,9 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 ### Incompatible mods
 **Any mods that patch these maps are incompatible:** Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
+
+### Recheck install instructions
+If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
 
 ## Common issues
 ### No trees/grass, or bushes are glitched
@@ -50,3 +55,6 @@ In order to move the greenhouse to a new area, the warp location needed to be ch
 
 ### Advanced Location Loader crashes
 Advanced Location Loader (ALL) will sometimes crash stating "It failed in the GameLoop.DayStarted Event" or an "Object reference can't be found". This is a current limitation with ALL. These crashes and error occur randomly. ALL doesn't always crash and it is very rare. A temporary fix is to simply restart your game. When ALL 2.0 is released in the future, all custom location loading will be fixed. Until then, you will have to bear with me as my hands are tied in this regard.
+
+## Ask for help
+If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
