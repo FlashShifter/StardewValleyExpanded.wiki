@@ -33,7 +33,7 @@ Those NPCs will be added in a future version of SVE.
 
 ## Common issues
 ### No trees/grass, or bushes are glitched
-That happens with pre-existing saves. You need to download {{nexus mod|173|Instant Grow Trees}}, play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
+That happens with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
  
 ### Conflict with another mod that changes maps
 Each map can only be replaced once, and SVE replaces nearly every map in the game. See the included Installation Guide for how to enable compatibility with supported mods.
