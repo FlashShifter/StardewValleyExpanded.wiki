@@ -1,66 +1,56 @@
-There are three different installation guides: SVE, Immersive Farm 2 Remastered, and Starblue Valley Compatibility files. If you want to play with all three of these, follow the installation guide in the order they are presented. Installation instructions are also included in all folders. **Do not use Vortex to install SVE!**
+← [[Home]]
 
-STARDEW VALLEY EXPANDED
+This page helps install Stardew Valley Expanded.
 
-*~*~*STEP 1*~*~*
-Please make sure you have the following mods installed. All of these mods are required for SVE to function correctly! There’s a checklist included in the download folder so you can double check you have everything.
- 
-1. SMAPI
-2. Content Patcher
-3. Entoarox Framework
-4. Advanced Location Loader
-5. Karmylla's Immersive Map Edits﻿
-6. Summit Reborn﻿
-7. Farm Type Manager
-8. Winter Grass
-9. NPC Map Locations﻿ - Only required if you use the Remastered Immersive Farm 2 map
-10. Unoffical Starblue Valley Update﻿ - Optional
+## Before you start
+Be aware of the following:
+1. **Follow the entire guide, read each step carefully, and do them in the exact order shown.** Doing the steps in the wrong order or skipping steps is the most common reason problems occur.
+2. **Don't use a mod manager like Vortex.** This can't be installed the same way as most mods.
+3. **Don't use with any mods that edit map layouts.** These are not compatible with SVE.
+4. **On MacOS, you need to copy the files into their respective folders.** Don't try to merge entire folders, since MacOS will delete files.
 
- 
-*~*~*STEP 2*~*~*
- 
-INSTALLATION
-______________________________________________________________________________
-(1) It is CRUCIAL you first download and install the above mods before this step!
- 
-(2) The Stardew Valley Expanded folder has two folders: Content and Mods. You will simply drag these two folders into your Stardew Valley root folder (main folder), overriding many files and adding my files to the mod directory. If you're on MAC, you will need to individually open up each of these folders and drag the contents to their respective folders.
- 
-(3) If Farm Type Manager is already being used, you will need to delete your character's data file so the default data file takes effect with the custom forage locations. You can also re-code the data files so you can keep your custom forage settings.
- 
-(4) Please see the mod compatibility list under “COMPATIBILITY” after this section. Any mod that edits any maps in the game are not compatible with SVE.
- 
-(5) If you're starting a new game, you are done! Enjoy the mod! If you're adding this mod to a save file that already exists, there are some additional steps:
-_____________________________________________________________________________
- 
- 
-*~*~*STEP 3*~*~*
-(Optional)
- 
-FOR EXISTING SAVE FILES
- 
-(1) Download: Instant Grow Trees﻿
- You will only need to have this mod installed for one in-game day. This will grow the hundreds of new trees that have been added to the game world. If you don't do this, it will take around 30 in-game days for the new trees to fully grow.
- 
-(2) In the SMAPI Console, you must type "world_bushreset", without the quotation marks. This Entoarox command will reset all of the bush locations in the game world. These new maps moved and added many bushes. If you don't input this command, the bushes in the world will be all over the place and won't make any sense.
- 
-(3) Unfortunately, there's nothing that can be done about the grass not spawning. If you want, you can install Time Freeze﻿ and CJB Item spawner﻿. With these two mods, you can freeze the time, spawn thousands of grass starters, and manually plant grass. This is, of course, optional.
+## Part I: install prerequisites
+1. Install ''all'' of these mods:
+   * [ ] [SMAPI](https://smapi.io/)
+   * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
+   * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
+   * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
+   * [ ] [Karmylla's Immersive Map Edits﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
+   * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
+   * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
+   * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
+2. Install these mods if needed:
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
+   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 
+## Part II: install the base mod
+1. Find your [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
+2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
+3. The download contains two folders: `Content` and `Mods`. Copy everything '''inside''' those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
 
-IMMERSIVE FARM 2 REMASTERED
+## Part III: install compatibility files
+### Immersive Farm 2
+1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
+2. Merge the download's `Mods` folder into your game's `Mods` folder.
 
-(1) Download and install SVE, following all instructions (important to do this before step 2).
+This will replace some files in SVE (primarily overriding the forest warp so it works with the farm).
  
-(2) Simply drag and drop the contents of the Mods folder into the root of your Stardew Valley folder. It will replace some files in SVE (primarily overriding the forest warp so it works with the farm). If you're on MAC, you will need to individually open up each of these folders and drag the contents to their respective folders.
- 
-(3) That's it! You're done!
- 
-PLEASE NOTE: There is a folder labeled "Fixed Greenhouse Tilesheets". When you have repaired your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. View the “Frequently Asked Questions” section for more details.
+NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[FAQs and common issues]] for more info.
 
+### Starblue Valley recolor
+If you use (or want to use) the Starblue Valley recolor:
+1. Install the [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) if haven't already.
+2. Download the [Starblue Valley Compatibility Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
+3. Open the download's `Open Me` folder.
+4. Merge the `Mods` folder into your game's `Mods` folder.
+5. If you're using Immersive Farm 2 Remastered, YOU MUST open the Immersive Farm folder and take either the broken Greenhouse or fixed Greenhouse tilesheets. Place these within the `assets` folder of your Immersive Farm 2 Remastered folder.
 
-STARBLUE VALLEY COMPATIBILITY FILES
+## Part IV: prepare existing save
+If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
-(1) Download and install Stardew Valley Expanded. Follow the installation guide that is included in the download folder.
- 
-(2) Open the Compatibility Files folder and drag the contents of the folders and override the files. If you're on MAC, you will need to individually open up each of these folders and drag the contents to their respective folders.
- 
-(3) That's it! You're done!
+1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
+2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
+3. Enter `world_bushreset` in the SMAPI console window. This will fix all of the bushes added to the game. If you skip this step, bushes will be all over the place and won't make sense.
+4. Grass won't spawn the first season.
+
+Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
