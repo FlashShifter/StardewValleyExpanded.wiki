@@ -1,13 +1,8 @@
 ← [[Home]]
 
-This page provides answers for common questions and issues.
+This page helps with common issues. See [[Home]] for the install guide, FAQs, etc.
 
 ## Contents
-* [General FAQs](#general-faqs)
-  * [Will SVE be updated for Stardew Valley 1.4?](#will-sve-be-updated-for-stardew-valley-14)
-  * [Does SVE work in multiplayer?](#does-sve-work-in-multiplayer)
-  * [Does SVE work with Longevity?](#does-sve-work-with-longevity)
-  * [Where are Sophia, Andy, Susan, and the Jenkins'?](#where-are-sophia-andy-susan-and-the-jenkins)
 * [Common issues](#common-issues)
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
   * [Conflict with another mod that changes maps](#conflict-with-another-mod-that-changes-maps)
@@ -17,19 +12,6 @@ This page provides answers for common questions and issues.
   * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
   * [Advanced Location Loader (ALL) crashes](#advanced-location-loader-crashes)
-
-## General FAQs
-### Will SVE be updated for Stardew Valley 1.4?
-Yes.
-
-### Does SVE work in multiplayer?
-Yes, as long as you build cabins first on the Immersive Farm 2 Remastered map.
-
-### Does SVE work with Longevity?
-Yep!
-
-### Where are Sophia, Andy, Susan, and the Jenkins'?
-Those NPCs will be added in a future version of SVE.
 
 ## Common issues
 ### No trees/grass, or bushes are glitched
