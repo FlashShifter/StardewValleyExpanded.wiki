@@ -17,6 +17,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
   * [Advanced Location Loader crashes](#advanced-location-loader-crashes)
   * [My mini map is the same](#my-mini-map-is-the-same)
+  * [Multiplayer will not let other players join](#multiplayer-will-not-let-other-players-join)
 * [Ask for help](#ask-for-help)
 
 ## Basics
@@ -60,6 +61,9 @@ Advanced Location Loader (ALL) will sometimes crash stating "It failed in the Ga
 
 ### My mini map is the same
 Your mini map/world map will not change unless you download the Immersive Farm 2 Remastered file alongside the main SVE file.
+
+### Multiplayer will not let other players join
+The current (version 1.0.5) Immersive Farm 2 Remastered map does not have pre-set cabin locations.  You will need to purchase the cabins from Robin before your friends can join you.
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
