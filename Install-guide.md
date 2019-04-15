@@ -20,7 +20,7 @@ Be aware of the following:
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 2. Install these mods if needed:
-   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want to see NPC locations on the map)
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want to see NPC locations on the map, or see a detailed world map without using Immersive Farm 2 Remastered)
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 
 ## Part II: install the base mod
