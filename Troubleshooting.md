@@ -44,6 +44,8 @@ Each map can only be replaced once, and SVE replaces nearly every map in the gam
 ### Forest map not loading, SMAPI says it's loaded twice
 You need to download SVE first, ''then'' Immersive Farm 2 Remastered. The new farm map also loads the forest map into the game, except with changed warp locations. The SVE content file present in the Immersive Farm 2 Remastered folder needs to override the content file present in the [CP] Stardew Valley Expanded folder.
 
+(Note: This should no longer be an issue in the latest version of SVE.)
+
 ### Warping from forest to immersive farm drops you in the lake
 You need to download Immersive Farm 2 Remastered again. The forest map needs to be replaced.
 
@@ -51,7 +53,7 @@ You need to download Immersive Farm 2 Remastered again. The forest map needs to 
 Karmylla's mod is required mod for the Pelican Town map and respective festivals (see requirements). Make sure you install her mod, then re-install SVE.
 
 ### Grass around dog house on the Immersive Farm map is a different color
-Make sure you install the latest version of Immersive Farm 2. 
+Make sure you install the latest version of Immersive Farm 2 Remastered. 
 
 ### Custom greenhouse building not showing up / can enter broken greenhouse
 In order to move the greenhouse to a new area, the warp location needed to be changed. Unfortunately, the greenhouse asset itself can't be moved as it is hard coded in the game, so a custom tile sheet is required to place the greenhouse building in a different area. This is also the reason why there are two versions of the tile sheet, one with the greenhouse fixed and the other being broken. I have plans to make multiple custom tile sheets that will include different greenhouses, but I need to ask permission from multiple mod authors to use their assets. As for being able to enter the greenhouse, that was an issue present in Immersive Farm 2 versions before 1.0.6, so make sure you've updated to the latest version.
@@ -60,7 +62,7 @@ In order to move the greenhouse to a new area, the warp location needed to be ch
 Advanced Location Loader (ALL) will sometimes crash stating "It failed in the GameLoop.DayStarted Event" or an "Object reference can't be found". This is a current limitation with ALL. These crashes and error occur randomly. ALL doesn't always crash and it is very rare. A temporary fix is to simply restart your game. When ALL 2.0 is released in the future, all custom location loading will be fixed. Until then, you will have to bear with me as my hands are tied in this regard.
 
 ### My mini map is the same
-Your mini map/world map will not change unless you download the Immersive Farm 2 Remastered file alongside the main SVE file. NPC Map Locations adds a more detailed world map, and has support for various recolors. 
+Your mini map/world map will not change unless you download the Immersive Farm 2 Remastered file alongside the main SVE file. It's based on the one from NPC Map Locations, which adds a more detailed world map and has support for various recolours, so if you are not using Immersive Farm 2, you can use the one from that mod or from your favourite recolour mod. 
 
 ### Multiplayer will not let other players join
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
