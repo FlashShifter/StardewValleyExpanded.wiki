@@ -53,7 +53,7 @@ You need to download Immersive Farm 2 Remastered again. The forest map needs to 
 Karmylla's mod is required mod for the Pelican Town map and respective festivals (see requirements). Make sure you install her mod, then re-install SVE.
 
 ### Grass around dog house on the Immersive Farm map is a different color
-Make sure you install the latest version of Immersive Farm 2 Remastered. 
+Make sure you're using the latest version of Immersive Farm 2 Remastered, then check your assets folder (not any of the subfolders!) for spring_extras.png, summer_extras.png, fall_extras.png, and winter_extras.png and delete them if they are present. (Don't delete the ones with a z in the names!)  
 
 ### Custom greenhouse building not showing up / can enter broken greenhouse
 In order to move the greenhouse to a new area, the warp location needed to be changed. Unfortunately, the greenhouse asset itself can't be moved as it is hard coded in the game, so a custom tile sheet is required to place the greenhouse building in a different area. This is also the reason why there are two versions of the tile sheet, one with the greenhouse fixed and the other being broken. I have plans to make multiple custom tile sheets that will include different greenhouses, but I need to ask permission from multiple mod authors to use their assets. As for being able to enter the greenhouse, that was an issue present in Immersive Farm 2 versions before 1.0.6, so make sure you've updated to the latest version.
