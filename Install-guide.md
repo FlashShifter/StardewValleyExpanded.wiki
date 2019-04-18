@@ -20,7 +20,7 @@ Be aware of the following:
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 2. Install these mods if needed:
-   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want to see NPC locations on the map, or see a detailed world map without using Immersive Farm 2 Remastered)
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 
 ## Part II: install the base mod
@@ -34,12 +34,18 @@ If you want to use Immersive Farm 2 (a new farm layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Merge the download's `Mods` folder into your game's `Mods` folder.
 
+This will replace some files in SVE (primarily overriding the forest warp so it works with the farm).
+
+NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[FAQs and common issues]] for more info.
+
+
 ### Starblue Valley recolor
 If you use (or want to use) the Starblue Valley recolor:
 1. Install the [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) if haven't already.
 2. Download the [Starblue Valley Compatibility Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 3. Open the download's `Open Me` folder.
 4. Merge the `Mods` folder into your game's `Mods` folder.
+5. If you're using Immersive Farm 2 Remastered, YOU MUST open the Immersive Farm folder and take either the broken Greenhouse or fixed Greenhouse tilesheets. Place these within the `assets` folder of your Immersive Farm 2 Remastered folder.
 
 ## Part IV: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
