@@ -24,7 +24,7 @@ Be aware of the following:
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 
 ## Part II: install the base mod
-1. Find your [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
+1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
 3. The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
 
