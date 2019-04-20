@@ -36,7 +36,7 @@ If you want to use Immersive Farm 2 (a new farm layout):
 
 This will replace some files in SVE (primarily overriding the forest warp so it works with the farm).
 
-NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[FAQs and common issues]] for more info.
+NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[troubleshooting]] for more info.
 
 
 ### Starblue Valley recolor
