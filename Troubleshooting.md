@@ -61,6 +61,9 @@ In order to move the greenhouse to a new area, the warp location needed to be ch
 ### Advanced Location Loader crashes
 Advanced Location Loader (ALL) will sometimes crash stating "It failed in the GameLoop.DayStarted Event" or an "Object reference can't be found". This is a current limitation with ALL. These crashes and error occur randomly. ALL doesn't always crash and it is very rare. A temporary fix is to simply restart your game. When ALL 2.0 is released in the future, all custom location loading will be fixed. Until then, you will have to bear with me as my hands are tied in this regard.
 
+###Mod crashed when loading asset 'AdvancedLocationLoader\FakePath_paths_objects\outdoorsTileSheet'
+Make sure the Advanced Location Loader folder is placed directly in your Mods folder, not in a subfolder. If you open Mods/AdvancedLocationLoader, you should see a manifest.json right inside it on the first level, not another folder down. ALL will crash for some people when kept in a subfolder. 
+
 ### My mini map is the same
 NPC Map Locations is required for the mini/world map, and it needs to be installed before SVE so that the assets folder is overwritten correctly. If you are using the Starblue Valley compatibility files, there is currently a bug with the file names. Renaming the PNGs inside the NPCMapLocations/assets/starblue_valley folder to starblue_valley_spring, starblue_valley_summer, starblue_valley_fall, and starblue_valley_winter (instead of sbv_spring etc) should fix it.
 
