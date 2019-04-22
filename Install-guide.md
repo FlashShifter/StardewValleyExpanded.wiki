@@ -1,6 +1,6 @@
 ← [[Home]]
 
-This page helps install Stardew Valley Expanded.
+This page helps install Stardew Valley Expanded manually. See also [[install instructions for the ModDrop mod manager|install guide (ModDrop)]].
 
 ## Before you start
 Be aware of the following:
