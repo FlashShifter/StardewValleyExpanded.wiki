@@ -62,7 +62,7 @@ In order to move the greenhouse to a new area, the warp location needed to be ch
 Advanced Location Loader (ALL) will sometimes crash stating "It failed in the GameLoop.DayStarted Event" or an "Object reference can't be found". This is a current limitation with ALL. These crashes and error occur randomly. ALL doesn't always crash and it is very rare. A temporary fix is to simply restart your game. When ALL 2.0 is released in the future, all custom location loading will be fixed. Until then, you will have to bear with me as my hands are tied in this regard.
 
 ### My mini map is the same
-Your mini map/world map will not change unless you download the Immersive Farm 2 Remastered file alongside the main SVE file. It's based on the one from NPC Map Locations, which adds a more detailed world map and has support for various recolours, so if you are not using Immersive Farm 2, you can use the one from that mod or from your favourite recolour mod. 
+NPC Map Locations is required for the mini/world map, and it needs to be installed before SVE so that the assets folder is overwritten correctly. If you are using the Starblue Valley compatibility files, there is currently a bug with the file names. Renaming the PNGs inside the NPCMapLocations/assets/starblue_valley folder to starblue_valley_spring, starblue_valley_summer, starblue_valley_fall, and starblue_valley_winter (instead of sbv_spring etc) should fix it.
 
 ### Multiplayer will not let other players join
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
