@@ -44,8 +44,6 @@ Each map can only be replaced once, and SVE replaces nearly every map in the gam
 ### Forest map not loading, SMAPI says it's loaded twice
 You need to download SVE first, ''then'' Immersive Farm 2 Remastered. The new farm map also loads the forest map into the game, except with changed warp locations. The SVE content file present in the Immersive Farm 2 Remastered folder needs to override the content file present in the [CP] Stardew Valley Expanded folder.
 
-(Note: This should no longer be an issue in the latest version of SVE.)
-
 ### Warping from forest to immersive farm drops you in the lake
 You need to download Immersive Farm 2 Remastered again. The forest map needs to be replaced.
 
