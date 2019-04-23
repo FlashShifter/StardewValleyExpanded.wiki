@@ -19,34 +19,25 @@ Be aware of the following:
    * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
    * [ ] [Karmylla's Immersive Map Edits﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
+   * [ ] [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 5. Also download these mods if needed:
+   * [ ] [Immersive Farm 2 Remastered](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files) (if you want to use the Remastered Immersive Farm 2 map)
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 6. Select all of the `.zip` files you downloaded in steps 4–5, and drag them onto the ModDrop window to add them.
 7. Click _Advanced Tools > Batch Install_, add all the files, and click _Confirm_.
+8. You should see a _Conflicts detected!_ screen. Resolve all conflicts by choosing Immersive Farm 2 (if available) else Stardew Valley Expanded.
 
-## Part II: install the base mod
-1. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
-2. Drag the zip onto ModDrop and add the mod.
-3. Hover over Stardew Valley Expanded in your mods list and click _Install_.
-4. You should see a _Conflicts detected!_ screen. Make sure Stardew Valley Expanded is selected for all conflicts.
-
-## Part III: install compatibility files
+## Part II: install compatibility files
 ### Immersive Farm 2
-If you want to use Immersive Farm 2 (a new farm layout):
-1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-2. Drag the zip onto ModDrop and add the mod.
-3. Hover over Immersive Farm 2 in your mods list and click _Install_.
-4. You should see a _Conflicts detected!_ screen. Make sure Immersive Farm 2 is selected for all conflicts.
-
-NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[troubleshooting]] for more info.
+If you want to use Immersive Farm 2 (a new farm layout): the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[troubleshooting]] for more info.
 
 ### Starblue Valley recolor
 See [[Starblue Valley recolor|Install guide#starblue valley recolor]] in the manual install guide. (This can't be installed through ModDrop due to how the download is structured.)
 
-## Part IV: prepare existing save
+## Part III: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
 See [['prepare existing save' in the manual install instructions|Install guide#part iv prepare existing save]] for more info.
