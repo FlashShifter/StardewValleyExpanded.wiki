@@ -15,13 +15,14 @@ Be aware of the following:
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
-   * [ ] [Karmylla's Immersive Map Edits﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
+   * [ ] [Karmylla's Immersive Maps - SVE Patch﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 2. Install these mods if needed:
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
-   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
+   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) _**OR**_
+   * [ ] [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
 
 ## Part II: install the base mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
@@ -36,16 +37,15 @@ If you want to use Immersive Farm 2 (a new farm layout):
 
 This will replace some files in SVE (primarily overriding the forest warp so it works with the farm).
 
-NOTE: the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[troubleshooting]] for more info.
 
+### Starblue or Eemie's recolor
+If you use (or want to use) a supported recolor:
+1. Install the recolor you prefer if you haven't already. ([Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) or [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050))
+2. Download the [Recolor Compatibility Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
+3. Open the downloaded 'Recolor Compatibility Files' folder.
+4. Open the folder matching your installed recolor - **either** 'Eemie's Recolor' or 'Starblue Valley Recolor'
+5. Merge the `Mods` folder into your game's `Mods` folder.
 
-### Starblue Valley recolor
-If you use (or want to use) the Starblue Valley recolor:
-1. Install the [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) if haven't already.
-2. Download the [Starblue Valley Compatibility Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-3. Open the download's `Open Me` folder.
-4. Merge the `Mods` folder into your game's `Mods` folder.
-5. If you're using Immersive Farm 2 Remastered, YOU MUST open the Immersive Farm folder and take either the broken Greenhouse or fixed Greenhouse tilesheets. Place these within the `assets` folder of your Immersive Farm 2 Remastered folder.
 
 ## Part IV: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
