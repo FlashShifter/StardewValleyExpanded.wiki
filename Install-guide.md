@@ -31,7 +31,7 @@ Be aware of the following:
 
 ## Part III: install compatibility files
 ### Immersive Farm 2
-If you want to use Immersive Farm 2 (a new farm layout):
+If you want to use Immersive Farm 2 (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Merge the download's `Mods` folder into your game's `Mods` folder.
 
