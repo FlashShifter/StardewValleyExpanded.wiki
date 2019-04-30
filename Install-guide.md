@@ -19,8 +19,8 @@ Be aware of the following:
    * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
-2. Install these mods if needed:
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
+2. Install these mods if needed:
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) _**OR**_
    * [ ] [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
 
