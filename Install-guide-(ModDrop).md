@@ -7,7 +7,7 @@ Be aware of the following:
 1. **ModDrop installation is easier but experimental.**
 2. **ModDrop only supports Windows.** For Linux/Mac, see the [[manual install instructions|install guide]].
 3. **Follow the entire guide, read each step carefully, and do them in the exact order shown.** Doing the steps in the wrong order or skipping steps is the most common reason problems occur.
-4. **Don't use any mods that edit map layouts.** Many of these will not be compatible.  For more information, [[see the Troubleshooting section|troubleshooting]].
+4. **Don't use any mods that edit map layouts.** Many of these will not be compatible.  For more information, see the [[Troubleshooting section|troubleshooting]].
 
 ## Part I: install prerequisites
 1. [Install SMAPI](https://smapi.io/).
