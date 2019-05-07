@@ -6,7 +6,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 Be aware of the following:
 1. **Follow the entire guide, read each step carefully, and do them in the exact order shown.** Doing the steps in the wrong order or skipping steps is the most common reason problems occur.
 2. **Don't use a mod manager like Vortex.** This can't be installed the same way as most mods.
-3. **Don't use any mods that edit map layouts.** These are not compatible with SVE.
+3. **Don't use any mods that edit map layouts.** Many of these will not be compatible.  For more information, [[see the Troubleshooting section|troubleshooting]].
 4. **On MacOS, hold down the Option key while merging folders.** Trying to merge without the option key will only give options for Skip and Replace, which can lead to file deletion.
 
 ## Part I: install prerequisites
