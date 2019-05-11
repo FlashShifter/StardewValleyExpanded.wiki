@@ -16,7 +16,7 @@ Be aware of the following:
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
-   * [ ] [Karmylla's Immersive Maps - SVE Patch﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
+   * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
