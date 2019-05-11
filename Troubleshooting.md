@@ -27,10 +27,11 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
-**Any mods that patch these maps are incompatible:** 
-_Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
+**Any mods that patch these maps are incompatible:**
 
-_Interior Building Maps_: Adventure Guild, Marnie's House/AnimalShop, Museum/ArchaeologyHouse, Blacksmith's Shop, Club, Elliott's House, Willie's Shop/FishShop, Haley's House, Harvey's Room, Harvey's Clinic/Hospital, Alex's House/JoshHouse, Leah's House, Lewis's House/ManorHouse, Saloon, Sam's House, Desert Oasis/SandyHouse, Robin's House/ScienceHouse, Sebastian's Room, Pierre's House/SeedShop, Pam's Trailer and House/Trailer_big, Witch's Hut, Wizard's House and Basement.
+*_Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
+
+*_Interior Building Maps_: Adventure Guild, Marnie's House/AnimalShop, Museum/ArchaeologyHouse, Blacksmith's Shop, Club, Elliott's House, Willie's Shop/FishShop, Haley's House, Harvey's Room, Harvey's Clinic/Hospital, Alex's House/JoshHouse, Leah's House, Lewis's House/ManorHouse, Saloon, Sam's House, Desert Oasis/SandyHouse, Robin's House/ScienceHouse, Sebastian's Room, Pierre's House/SeedShop, Pam's Trailer and House/Trailer_big, Witch's Hut, Wizard's House and Basement.
 
 **Note**: These interior maps are handled by the required mod Karmylla's Immersive Maps - SVE edition.  Any compatibility patches for the original edition of Karmylla's maps are **NOT** compatible with SVE.
 
