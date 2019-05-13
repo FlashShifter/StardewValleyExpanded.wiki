@@ -12,6 +12,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Conflict with another mod that changes maps](#conflict-with-another-mod-that-changes-maps)
   * [Forest map not loading, SMAPI says it's loaded twice](#forest-map-not-loading-smapi-says-its-loaded-twice)
   * [Warping from forest to immersive farm drops you in the lake](#warping-from-forest-to-immersive-farm-drops-you-in-the-lake)
+  * [Warping from bus stop to immersive farm is glitched](#Warping-from-bus-stop-to-immersive-farm-is-glitched)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
   * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
@@ -52,6 +53,9 @@ You need to download SVE first, ''then'' Immersive Farm 2 Remastered. The new fa
 
 ### Warping from forest to immersive farm drops you in the lake
 You need to download Immersive Farm 2 Remastered again. The forest map needs to be replaced.
+
+### Warping from bus stop to immersive farm is glitched
+Immersive Farm 2 Remastered is only compatible with the standard farm.  Either start a new save file or [edit your save file](https://stardewvalleywiki.com/Saves#Edit_a_save).  If you are unsure of how to do this, please ask for help.
 
 ### Town has pink flowers instead of buildings/crops
 Karmylla's mod is required mod for the Pelican Town map and respective festivals (see requirements). Make sure you install her mod, then re-install SVE.
