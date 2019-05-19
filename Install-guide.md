@@ -34,10 +34,7 @@ Be aware of the following:
 ### Immersive Farm 2
 If you want to use Immersive Farm 2 (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-2. Merge the download's `Mods` folder into your game's `Mods` folder.
-
-This will replace some files in SVE (primarily overriding the forest warp so it works with the farm).
-
+2. Drag the `[CP] Immersive Farm 2 Remastered` and `[FTM] Stardew Valley Expanded` folders into your Mods folder.
 
 ### Starblue or Eemie's recolor
 If you use (or want to use) a supported recolor:
