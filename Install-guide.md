@@ -15,7 +15,7 @@ Be aware of the following:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
-   * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
+   * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
