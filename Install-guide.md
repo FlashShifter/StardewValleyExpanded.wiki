@@ -31,7 +31,7 @@ Be aware of the following:
 3. The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
 
 ## Part III: install compatibility files
-### Immersive Farm 2 Remasetered
+### Immersive Farm 2 Remastered
 If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Stardew Valley Expanded` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder.
