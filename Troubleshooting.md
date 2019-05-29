@@ -9,15 +9,15 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
-  * [Conflict with another mod that changes maps](#conflict-with-another-mod-that-changes-maps)
-  * [Forest map not loading, SMAPI says it's loaded twice](#forest-map-not-loading-smapi-says-its-loaded-twice)
-  * [Warping from forest to immersive farm drops you in the lake](#warping-from-forest-to-immersive-farm-drops-you-in-the-lake)
-  * [Warping from bus stop to immersive farm is glitched](#Warping-from-bus-stop-to-immersive-farm-is-glitched)
+  * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
-  * [Grass around dog house on the Immersive Farm map is a different color](#grass-around-dog-house-on-the-immersive-farm-map-is-a-different-color)
-  * [Custom greenhouse building not showing up / can enter broken greenhouse](#custom-greenhouse-building-not-showing-up--can-enter-broken-greenhouse)
+  * [Strings/StringsFromMaps whenever inspecting something in town](#stringsstringsfrommaps-whenever-inspecting-something-in-town)
+  * [Warp Problems with Forest, Bus Stop, etc (IF2R)](#warp-problems-with-forest-bus-stop-etc-if2r)
+  * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
+  * [Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)](#can-enter-broken-greenhouse-or-farmhands-greenhouse-doesnt-get-repaired-if2r)
+  * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
+  * [Multiplayer will not let other players join (IF2R)](#multiplayer-will-not-let-other-players-join-if2r)
   * [My mini map is the same](#my-mini-map-is-the-same)
-  * [Multiplayer will not let other players join](#multiplayer-will-not-let-other-players-join)
 * [Ask for help](#ask-for-help)
 
 ## Basics
@@ -25,7 +25,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
-**Any mods that patch these maps are incompatible:**
+**Any mods that replace these maps are incompatible:**
 
 * _Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
@@ -40,34 +40,37 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 ### No trees/grass, or bushes are glitched
 That happens with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
  
-### Conflict with another mod that changes maps
-Each map can only be replaced once, and SVE replaces nearly every map in the game. See the included Installation Guide for how to enable compatibility with supported mods.
+### Conflicts with other mods that change maps, maps loaded twice
+SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
 
 (Note: replacing the SVE map files directly is not recommended, since that will break many SVE events that expect the SVE map layouts.)
 
-### Forest map not loading, SMAPI says it's loaded twice
-Make sure you are using the latest versions of SVE and Immersive Farm 2 Remastered, and are not using any other maps that replace the forest.
-
-### Warping from forest to immersive farm drops you in the lake
-This should no longer happen with the latest versions of SVE and Immersive Farm 2 Remastered.
-
-### Warping from bus stop to immersive farm is glitched
-Immersive Farm 2 Remastered is only compatible with the standard farm.  Either start a new save file or [edit your save file](https://stardewvalleywiki.com/Saves#Edit_a_save).  If you are unsure of how to do this, please ask for help.
-
 ### Town has pink flowers instead of buildings/crops
-Karmylla's mod is required mod for the Pelican Town map and respective festivals (see requirements). Make sure you install the SVE version of her mod.
+Make sure you've installed Karmylla's Immersive Maps, that you've got the SVE Edition and not the original, and that you don't accidentally have both the original and SVE editions at the same time. If you've updated from an earlier version of Karmylla's maps, there may have been a folder name change that left you with two copies of the same mod, so removing the earlier version should fix that, too.
 
-### Grass around dog house on the Immersive Farm map is a different color
+### Strings/StringsFromMaps whenever inspecting something in town
+Something has gone wrong with the main SVE installation - Karmylla's maps are installed, but not SVE's data edits for them. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called [CP] Stardew Valley Expanded in your Mods folder (not Mods/Mods or Mods/Stardew Valley Expanded/Mods).
+
+### Warp Problems with Forest, Bus Stop, etc (IF2R)
+Check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders.
+
+### Grass around farm's dog house is a different color (IF2R)
 Make sure you're using a supported recolor (currently only eemie's or starblue).
 
-### Custom greenhouse building not showing up / can enter broken greenhouse
-The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, but it still doesn't work with custom greenhouse interiors without map editing. To use a custom exterior, find the seasonal houses.png files from your desired recolor, and rename them to `spring_houses.png`, `summer_houses.png`, etc. Then replace the ones in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
+### Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)
+The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, now. Make sure you're using version 1.1.4 or higher for the multiplayer fix.
+
+### Custom greenhouse interiors/exteriors (IF2R)
+
+IF2R won't work with custom greenhouse interiors without map editing. A map maker can make their greenhouse compatible by looking at the IF2R version and making sure that the shed portion and entrance/exit stay at the same coordinates in their version, then replace the greenhouse map directly in the [CP] Immersive Farm 2 Remastered/assets` folder. 
+
+To use a custom exterior, find the seasonal houses.png files from your desired recolor, and rename them to `spring_houses.png`, `summer_houses.png`, etc. Then replace the ones in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
+
+### Multiplayer will not let other players join (IF2R)
+Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
 ### My mini map is the same
-NPC Map Locations is required for the mini/world map, and it needs to be installed before SVE so that the assets folder is overwritten correctly. If you are using the Starblue Valley compatibility files, there is currently a bug with the file names. Renaming the PNGs inside the NPCMapLocations/assets/starblue_valley folder to starblue_valley_spring, starblue_valley_summer, starblue_valley_fall, and starblue_valley_winter (instead of sbv_spring etc) should fix it.
-
-### Multiplayer will not let other players join
-Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
+NPC Map Locations is required for the mini/world map, and it needs to be installed separately (from its own Nexus page) *before* SVE, so that the assets folder is overwritten correctly. 
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
