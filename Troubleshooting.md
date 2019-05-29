@@ -49,7 +49,7 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 Make sure you've installed Karmylla's Immersive Maps, that you've got the SVE Edition and not the original, and that you don't accidentally have both the original and SVE editions at the same time. If you've updated from an earlier version of Karmylla's maps, there may have been a folder name change that left you with two copies of the same mod, so removing the earlier version should fix that, too.
 
 ### Strings/StringsFromMaps whenever inspecting something in town
-Something has gone wrong with the main SVE installation - Karmylla's maps are installed, but not SVE's data edits for them. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called [CP] Stardew Valley Expanded in your Mods folder (not Mods/Mods or Mods/Stardew Valley Expanded/Mods).
+Something has gone wrong with the main SVE installation - Karmylla's maps are installed, but not SVE's data edits for them. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`).
 
 ### Warp Problems with Forest, Bus Stop, etc (IF2R)
 Check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders.
