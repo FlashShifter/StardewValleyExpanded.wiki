@@ -62,7 +62,7 @@ The greenhouse's broken/fixed status should correctly reflect whether or not you
 
 ### Custom greenhouse interiors/exteriors (IF2R)
 
-IF2R won't work with custom greenhouse interiors without map editing. A map maker can make their greenhouse compatible by looking at the IF2R version and making sure that the shed portion and entrance/exit stay at the same coordinates in their version, then replace the greenhouse map directly in the [CP] Immersive Farm 2 Remastered/assets` folder. 
+IF2R won't work with custom greenhouse interiors without map editing. A map maker can make their greenhouse compatible by looking at the IF2R version and making sure that the shed portion and entrance/exit stay at the same coordinates in their version, then replace the greenhouse map directly in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
 
 To use a custom exterior, find the seasonal houses.png files from your desired recolor, and rename them to `spring_houses.png`, `summer_houses.png`, etc. Then replace the ones in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
 
