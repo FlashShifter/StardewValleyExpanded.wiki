@@ -17,7 +17,7 @@ Be aware of the following:
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
-   * [ ] [Custom NPC Fixes] (https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
+   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
    * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
