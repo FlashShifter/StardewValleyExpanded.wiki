@@ -24,17 +24,20 @@ See the [[install guide]].
 Yes.
 
 ### Does SVE work in multiplayer?
-Yes, as long as you build cabins first on the Immersive Farm 2 Remastered map.
+Yes!
 
 ### Does SVE work with Longevity?
 Yep!
+
+### Does SVE work with the Looking for Love mod?
+Not at this moment.
 
 ### Can you make SVE compatible with mod X?
 I plan to make compatibility patches for several mods, and authors are welcome to create their own compatibility patches. See [[Troubleshooting#incompatible mods]] for a list of specifically incompatible mods.
 
 ## Content
-### Where are Sophia, Andy, Susan, and the Jenkins'?
-Those NPCs will be added in a future version of SVE.
+### Where are Sophia and Susan?
+These two new farmer NPCs will be added in a future version of SVE. Development of SVE is still on going!
 
 ### How do I get to the Lost Woods?
 I didn't include details on the Lost Woods because it's a secret map. You'll need to explore the world and discover this map for yourself! Trust me, it'll be well worth it.
@@ -43,7 +46,7 @@ I didn't include details on the Lost Woods because it's a secret map. You'll nee
 I felt like showing this map, along with several others (particularly the festival maps), would reveal too much information on their design. You'll need to experience these maps in-game to see them.
 
 ### I have some suggestions!
-I'm completely open to suggestions and feedback! I made this mod not just for me, but for the Stardew Valley community. Feel free to post suggestions on the mod page.
+I'm completely open to suggestions and feedback! I made this mod not just for me, but for the Stardew Valley community. Feel free to post suggestions on the mod page or to PM me.
 
 ## Something went wrong!
 See [[Troubleshooting]] for help.
