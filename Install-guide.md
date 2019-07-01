@@ -21,7 +21,7 @@ Be aware of the following:
    * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
-   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239)
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) **and** the `Assets for Stardew Valley Expanded` in the Optional Downloads of that same page.
 2. Install these mods if needed:
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) _**OR**_
    * [ ] [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
