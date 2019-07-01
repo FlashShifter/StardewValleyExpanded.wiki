@@ -62,10 +62,14 @@ The greenhouse's broken/fixed status should correctly reflect whether or not you
 
 ### Custom greenhouse interiors/exteriors (IF2R)
 
-IF2R won't work with custom greenhouse interiors without map editing. A map maker can make their greenhouse compatible by looking at the IF2R version and making sure that the shed portion and entrance/exit stay at the same coordinates in their version, then replace the greenhouse map directly in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
+IF2R can now use custom greenhouse interiors and exteriors! They need to be installed in a specific way in order to be compatible. 
 
-To use a custom exterior, find the seasonal houses.png files from your desired recolor, and rename them to `spring_houses.png`, `summer_houses.png`, etc. Then replace the ones in the `[CP] Immersive Farm 2 Remastered/assets` folder. 
+To use a new greenhouse interior, download the map you want to use and copy its map file (`.tbin`) and associated tilesheets (`.png`) to the `[CP] Immersive  Farm 2 Remastered/overrides` folder. The map file needs to be named Greenhouse.tbin -- if it's not called that already, rename it! It should look something like this:
+![For DaisyNiko's Oasis Greenhouse](https://cdn.discordapp.com/attachments/156109690059751424/592795443411550208/greenhouseoverride.png)
 
+That's it! Don't install the rest of the downloaded greenhouse mod, or you'll get errors about more than one more trying to load the greenhouse. Just copy those files into IF2R's overrides folder and leave the rest out.
+
+Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_houses.png`, and `winter_houses.png` in the overrides folder to use a custom greenhouse appearance. Just rename the files you have if necessary.
 ### Multiplayer will not let other players join (IF2R)
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
