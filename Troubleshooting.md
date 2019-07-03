@@ -74,7 +74,7 @@ Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_h
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
 ### My mini map is the same
-NPC Map Locations is required for the mini/world map, and it needs to be installed separately (from its own Nexus page) *before* SVE, so that the assets folder is overwritten correctly. 
+NPC Map Locations is required for the mini/world map. Make sure it is installed, and that you've also installed the `Assets for Stardew Valley Expanded` from the optional files into the NPCMapLocations folder. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
