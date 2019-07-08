@@ -12,7 +12,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps whenever inspecting something in town](#stringsstringsfrommaps-whenever-inspecting-something-in-town)
-  * [Warp Problems with Forest, Bus Stop, etc (IF2R)](#warp-problems-with-forest-bus-stop-etc-if2r)
+  * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
   * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
   * [Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)](#can-enter-broken-greenhouse-or-farmhands-greenhouse-doesnt-get-repaired-if2r)
   * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
@@ -51,8 +51,10 @@ Make sure you've installed Karmylla's Immersive Maps, that you've got the SVE Ed
 ### Strings/StringsFromMaps whenever inspecting something in town
 Something has gone wrong with the main SVE installation - Karmylla's maps are installed, but not SVE's data edits for them. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`).
 
-### Warp Problems with Forest, Bus Stop, etc (IF2R)
-Check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders.
+### Warp Problems with Forest, Bus Stop, Oasis, etc (IF2R)
+For warps from the Forest and BusStop, check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders. If you use SaveAnywhere or cheat mods to visit other maps without leaving the farmhouse normally, the warps will not be updated until the first time you enter the farm map.
+
+For warps from Sandy's house, or the Wizard's tower, make sure you are not using a mod with conflicting maps, such as Looking For Love. (That particular mod has a config.json you can disable Sandy and the Wizard in.) Multiple mods trying to load the same map make neither load, which in addition to dumping you in the water can lock up the game when scripted content tries to path NPCs or the player into areas that don't exist. 
 
 ### Grass around farm's dog house is a different color (IF2R)
 Make sure you're using a supported recolor (currently only eemie's or starblue).
