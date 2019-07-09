@@ -38,7 +38,7 @@ Be aware of the following:
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/598159305878929443/Folder2.png">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/598166912567869452/Folder2b.png">
 </p>
 
 ## Part III: install compatibility files
