@@ -22,6 +22,12 @@ Be aware of the following:
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) **and** the `Assets for Stardew Valley Expanded` in the Optional Downloads of that same page.
+
+**Your Mods folder should now look something like this, plus any additional mods you may have installed:**
+<p align="center">
+  <img alt="No trailing numbers, no folders in folders, and the NPC Map Locations additional assets folder is not living in Mods." src="https://cdn.discordapp.com/attachments/340622032456777731/598157109603074048/Folder1.png">
+</p>
+
 2. Install these mods if needed:
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) _**OR**_
    * [ ] [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
@@ -29,7 +35,12 @@ Be aware of the following:
 ## Part II: install the base mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
-3. The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
+3. **Open the downloaded folder before moving it to Mods.** The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
+
+**After installing the main SVE mod, your Mods folder should look like this:**
+<p align="center">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/598159305878929443/Folder2.png">
+</p>
 
 ## Part III: install compatibility files
 ### Immersive Farm 2 Remastered
@@ -51,7 +62,7 @@ If you're starting a new save, you're done! You can skip this section. ***Follow
 
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
 2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
-3. Enter `world_bushreset` in the SMAPI console window. This will fix all of the bushes added to the game. If you skip this step, bushes will be all over the place and won't make sense.
+3. Install [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269). Enter `world_bushreset` in the SMAPI console window. This will fix all of the bushes added to the game. If you skip this step, bushes will be all over the place and won't make sense.
 4. Grass won't spawn the first season.
 
 Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
