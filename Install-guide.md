@@ -14,7 +14,6 @@ Be aware of the following:
 1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
-   * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
