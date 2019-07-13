@@ -39,6 +39,12 @@ I plan to make compatibility patches for several mods, and authors are welcome t
 ### Where are Sophia and Susan?
 These two new farmer NPCs will be added in a future version of SVE. Development of SVE is still on going!
 
+### Where's the bat/mushroom cave?
+South East!
+
+### Where's secret note #18 in the desert?
+It's by the water, near the Oasis building.
+
 ### How do I get to the Lost Woods?
 There's a certain stone slab somewhere in Cindersap Forest...
 
