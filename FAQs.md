@@ -40,7 +40,7 @@ I plan to make compatibility patches for several mods, and authors are welcome t
 These two new farmer NPCs will be added in a future version of SVE. Development of SVE is still on going!
 
 ### Where's the bat/mushroom cave?
-South East!
+South east!
 
 ### Where's secret note #18 in the desert?
 It's by the water, near the Oasis building.
