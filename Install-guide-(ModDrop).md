@@ -16,17 +16,17 @@ Be aware of the following:
 4. Download _all_ of these mods into a separate folder. (Don't unzip them or put them in `Mods`!)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
-   * [ ] [Advanced Location Loader](https://www.nexusmods.com/stardewvalley/mods/2270)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
+   * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [Karmylla's Immersive Map Edits﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
-   * [ ] [Summit Reborn﻿](https://www.nexusmods.com/stardewvalley/mods/2073)
+   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
    * [ ] [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) **and** the `Assets for Stardew Valley Expanded` in the Optional Downloads of that same page.
 5. Also download these mods if needed:
    * [ ] [Immersive Farm 2 Remastered](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files) (if you want to use the Remastered Immersive Farm 2 map)
-   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) (if you want the Remastered Immersive Farm 2 map)
-   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
+   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) OR [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
 6. Select all of the `.zip` files you downloaded in steps 4–5, and drag them onto the ModDrop window to add them.
 7. Click _Advanced Tools > Batch Install_, add all the files, and click _Confirm_.
 8. You should see a _Conflicts detected!_ screen. Resolve all conflicts by choosing Immersive Farm 2 (if available) else Stardew Valley Expanded.
