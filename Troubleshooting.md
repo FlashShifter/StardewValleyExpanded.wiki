@@ -12,6 +12,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps whenever inspecting something in town](#stringsstringsfrommaps-whenever-inspecting-something-in-town)
+  * [Double greenhouses (greenhouse drawn in default location in the water) (IF2R)](#double-greenhouses-greenhouse-drawn-in-default-location-in-the-water-if2r)
   * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
   * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
   * [Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)](#can-enter-broken-greenhouse-or-farmhands-greenhouse-doesnt-get-repaired-if2r)
@@ -58,6 +59,22 @@ For warps from Sandy's house, or the Wizard's tower, make sure you are not using
 
 ### Grass around farm's dog house is a different color (IF2R)
 Make sure you're using a supported recolor (currently only eemie's or starblue).
+
+### Double greenhouses (greenhouse drawn in default location in the water) (IF2R)
+Check if you are using a mod that modifies the `houses` file, like a seasonal buildings mod, or HD Sprites. If you're using a buildings mod that is overriding IF2R's "blanking" of the greenhouse, you can open `[CP] Immersive Farm 2 Remastered/manifest.json` in a text editor and add an optional dependency on that mod. For example, adding a dependency on Elle's Seasonal Buildings to make sure IF2R goes last:
+
+```
+"Dependencies": [
+   {
+      "UniqueID": "Elle.SeasonalBuildings",
+      "IsRequired": false
+   }
+]
+```
+
+(This shouldn't actually be necessary for Elle's buildings, just an example.) You can find the UniqueID of the mod you want to load after by opening its `manifest.json` in its own mod folder, and checking the `UniqueID` field there.
+
+For HD Sprites, you can open its `config.json` and disable its `houses` edit from there. 
 
 ### Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)
 The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, now. Make sure you're using version 1.1.4 or higher for the multiplayer fix.
