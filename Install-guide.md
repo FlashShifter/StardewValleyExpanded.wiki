@@ -20,7 +20,7 @@ Be aware of the following:
    * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
-   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) **and** the `Assets for Stardew Valley Expanded` in the Optional Downloads of that same page.
+   * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) SVE Version.
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
