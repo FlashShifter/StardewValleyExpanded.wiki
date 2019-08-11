@@ -54,5 +54,8 @@ Somewhere deep within Forest West...
 ### I have some suggestions!
 I'm completely open to suggestions and feedback! I made this mod not just for me, but for the Stardew Valley community. Feel free to post suggestions on the mod page or to PM me.
 
+### I'm experiencing a lot of lag?
+Install the Grampleton Fields Removed misc file. This map is very big and requires a strong PC to run.
+
 ## Something went wrong!
 See [[Troubleshooting]] for help.
