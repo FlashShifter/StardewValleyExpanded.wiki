@@ -88,7 +88,10 @@ To use a new greenhouse interior, download the map you want to use and copy its 
 
 That's it! Don't install the rest of the downloaded greenhouse mod, or you'll get errors about more than one more trying to load the greenhouse. Just copy those files into IF2R's overrides folder and leave the rest out.
 
-Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_houses.png`, and `winter_houses.png` in the overrides folder to use a custom greenhouse appearance. Just rename the files you have if necessary.
+Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_houses.png`, and `winter_houses.png` in the overrides folder to use a custom greenhouse appearance. Just rename the files you have if necessary. (If this doesn't work, check the `[CP] Immersive Farm 2 Remastered/assets` folder for seasonal houses pngs and remove them. These are extra and should be removed in later versions.)
+
+**Note**: Seasonal greenhouse *maps* are not currently supported by this method. To use a seasonal greenhouse map like Spacious Greenhouse, or Pookachu's Seasonal Greenhouse, you'll also need to use overwrite the `content.json` in the `[CP] Immersive Farm 2 Remastered` folder [with this one](https://cdn.discordapp.com/attachments/156109690059751424/609080138176659476/content.json).
+
 ### Multiplayer will not let other players join (IF2R)
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
