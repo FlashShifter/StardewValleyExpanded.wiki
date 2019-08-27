@@ -24,7 +24,7 @@ Be aware of the following:
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and the NPC Map Locations additional assets folder is not living in Mods." src="https://cdn.discordapp.com/attachments/340622032456777731/598157109603074048/Folder1.png">
+  <img alt="No trailing numbers, no folders in folders, and the NPC Map Locations additional assets folder is not living in Mods." src="https://cdn.discordapp.com/attachments/340622032456777731/606527027591249930/beforesve.jpg">
 </p>
 
 2. Install these mods if needed:
@@ -38,7 +38,7 @@ Be aware of the following:
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/598166912567869452/Folder2b.png">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/606527016791048221/aftersve.jpg">
 </p>
 
 ## Part III: install compatibility files
