@@ -34,6 +34,9 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 **Note**: These interior maps are handled by the required mod Karmylla's Immersive Maps - SVE edition.  Any compatibility patches for the original edition of Karmylla's maps are **NOT** compatible with SVE.
 
+* _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis).
+
+
 ### Recheck install instructions
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
 
