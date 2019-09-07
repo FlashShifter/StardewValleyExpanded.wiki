@@ -17,7 +17,6 @@ Be aware of the following:
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
-   * [ ] [Karmylla's Immersive Maps - SVE Edition﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) SVE Version.
