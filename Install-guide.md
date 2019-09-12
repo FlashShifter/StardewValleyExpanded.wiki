@@ -23,7 +23,7 @@ Be aware of the following:
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and the NPC Map Locations additional assets folder is not living in Mods." src="https://cdn.discordapp.com/attachments/340622032456777731/606527027591249930/beforesve.jpg">
+  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations is the SVE version." src="https://cdn.discordapp.com/attachments/340622032456777731/621744186630340609/beforeSVE.png">
 </p>
 
 2. Install these mods if needed:
@@ -37,10 +37,10 @@ Be aware of the following:
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, everything in its own folder" src="https://cdn.discordapp.com/attachments/340622032456777731/606527016791048221/aftersve.jpg">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/340622032456777731/621744181424947252/afterSVE.png">
 </p>
 
-## Part III: install compatibility files
+## Part III: install optional files
 ### Immersive Farm 2 Remastered
 If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
@@ -54,6 +54,10 @@ If you use (or want to use) a supported recolor:
 4. Open the folder matching your installed recolor - **either** 'Eemie's Recolor' or 'Starblue Valley Recolor'
 5. Merge the `Mods` folder into your game's `Mods` folder.
 
+### Grampleton Fields
+If you want to install the optional large sandbox map:
+1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
+2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
 
 ## Part IV: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
