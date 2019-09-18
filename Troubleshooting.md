@@ -12,7 +12,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
-  * [Strings/StringsFromMaps whenever inspecting something in town](#stringsstringsfrommaps-whenever-inspecting-something-in-town)
+  * [Strings/StringsFromMaps when inspecting](#stringsstringsfrommaps-when-inspecting)
   * [Double greenhouses (greenhouse drawn in default location in the water) (IF2R)](#double-greenhouses-greenhouse-drawn-in-default-location-in-the-water-if2r)
   * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
   * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
