@@ -8,6 +8,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Incompatible mods](#incompatible-mods)
   * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
+  * [...contains files, but none of them are manifest.json](#contains-files-but-none-of-them-are-manifestjson)
   * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
@@ -37,13 +38,17 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis).
 
 
-### Recheck install instructions
+### Recheck install instructions, update required mods
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
 
 ## Common issues
+### ...contains files, but none of them are manifest.json
+
+The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
+
 ### No trees/grass, or bushes are glitched
-That happens with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
- 
+That happens with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
+
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
 
@@ -52,8 +57,8 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 ### Town has pink flowers instead of buildings/crops
 Make sure you've installed Karmylla's Immersive Maps, that you've got the SVE Edition and not the original, and that you don't accidentally have both the original and SVE editions at the same time. If you've updated from an earlier version of Karmylla's maps, there may have been a folder name change that left you with two copies of the same mod, so removing the earlier version should fix that, too.
 
-### Strings/StringsFromMaps whenever inspecting something in town
-Something has gone wrong with the main SVE installation - Karmylla's maps are installed, but not SVE's data edits for them. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`).
+### Strings/StringsFromMaps when inspecting
+Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
 
 ### Warp Problems with Forest, Bus Stop, Oasis, etc (IF2R)
 For warps from the Forest and BusStop, check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders. If you use SaveAnywhere or cheat mods to visit other maps without leaving the farmhouse normally, the warps will not be updated until the first time you enter the farm map.
@@ -80,7 +85,7 @@ Check if you are using a mod that modifies the `houses` file, like a seasonal bu
 For HD Sprites, you can open its `config.json` and disable its `houses` edit from there. 
 
 ### Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)
-The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, now. Make sure you're using version 1.1.4 or higher for the multiplayer fix.
+The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, now. Make sure you're using version 1.1.4 or higher for the multiplayer fix, and that both players have installed all three parts of the IF2R download. If anyone is missing the `[TMX] Immersive Farm 2 Remastered` pack, the greenhouse won't work for them.
 
 ### Custom greenhouse interiors/exteriors (IF2R)
 
@@ -99,7 +104,7 @@ Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_h
 Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
 ### My mini map is the same
-NPC Map Locations is required for the mini/world map. Make sure it is installed, and that you've also installed the `Assets for Stardew Valley Expanded` from the optional files into the NPCMapLocations folder. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
+NPC Map Locations is required for the mini/world map. Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
