@@ -9,7 +9,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
   * [...contains files, but none of them are manifest.json](#contains-files-but-none-of-them-are-manifestjson)
-  * [Trees/debris/grass/bushes are glitched everywhere](# Trees/debris/grass/bushes-are-glitched-everywhere)
+  * [Trees/debris/grass/bushes are glitched everywhere](#Trees/debris/grass/bushes-are-glitched-everywhere)
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps when inspecting](#stringsstringsfrommaps-when-inspecting)
