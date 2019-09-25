@@ -31,11 +31,13 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 * _Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
-* _Interior Building Maps_: AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
+* _Interior Building Maps_: Mines, Skull Cavern, AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
 
 **Note**: These interior maps are handled by the required mod Karmylla's Immersive Maps - SVE edition.  Any compatibility patches for the original edition of Karmylla's maps are **NOT** compatible with SVE.
 
 * _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis).
+
+* _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
 
 
 ### Recheck install instructions, update required mods
@@ -64,9 +66,6 @@ Something has gone wrong with the main SVE installation. Make sure that you inst
 For warps from the Forest and BusStop, check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders. If you use SaveAnywhere or cheat mods to visit other maps without leaving the farmhouse normally, the warps will not be updated until the first time you enter the farm map.
 
 For warps from Sandy's house, or the Wizard's tower, make sure you are not using a mod with conflicting maps, such as Looking For Love. (That particular mod has a config.json you can disable Sandy and the Wizard in.) Multiple mods trying to load the same map make neither load, which in addition to dumping you in the water can lock up the game when scripted content tries to path NPCs or the player into areas that don't exist. 
-
-### Grass around farm's dog house is a different color (IF2R)
-Make sure you're using a supported recolor (currently only eemie's or starblue).
 
 ### Double greenhouses (greenhouse drawn in default location in the water) (IF2R)
 Check if you are using a mod that modifies the `houses` file, like a seasonal buildings mod, or HD Sprites. If you're using a buildings mod that is overriding IF2R's "blanking" of the greenhouse, you can open `[CP] Immersive Farm 2 Remastered/manifest.json` in a text editor and add an optional dependency on that mod. For example, adding a dependency on Elle's Seasonal Buildings to make sure IF2R goes last:
