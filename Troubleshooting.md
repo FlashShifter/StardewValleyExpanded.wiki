@@ -48,8 +48,8 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 
 The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
 
-### No trees/grass, or bushes are glitched
-That happens with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself.
+### Trees/debris/grass/bushes are glitched everywhere
+That happens when the vanilla maps are loaded or with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself. Glitched debris and trees will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820)
 
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
