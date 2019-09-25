@@ -9,7 +9,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
   * [...contains files, but none of them are manifest.json](#contains-files-but-none-of-them-are-manifestjson)
-  * [No trees/grass, or bushes are glitched](#no-treesgrass-or-bushes-are-glitched)
+  * [Trees/debris/grass/bushes are glitched everywhere](# Trees/debris/grass/bushes-are-glitched-everywhere)
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps when inspecting](#stringsstringsfrommaps-when-inspecting)
@@ -49,7 +49,7 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
 
 ### Trees/debris/grass/bushes are glitched everywhere
-That happens when the vanilla maps are loaded or with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself. Glitched debris and trees will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
+That happens when the vanilla maps are loaded or with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself. Glitched debris and trees will need to be manually removed via debug mode or [No Clip (https://www.nexusmods.com/stardewvalley/mods/2820).
 
 ### A bush is blocking the Adventurer's Guild
 This happens due to not replacing the town.xnb file within the contents folder of the game directory and watching the introduction cutscene. Use [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) to enter <code>world_bushreset</code> into the SMAPI window to fix this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip] (https://www.nexusmods.com/stardewvalley/mods/2820).
