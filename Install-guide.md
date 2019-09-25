@@ -16,6 +16,7 @@ Be aware of the following:
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
+   * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
