@@ -46,6 +46,7 @@ Be aware of the following:
 If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Stardew Valley Expanded` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder.
+3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
 ### Starblue or Eemie's recolor
 If you use (or want to use) a supported recolor:
