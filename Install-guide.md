@@ -55,6 +55,8 @@ If you use (or want to use) a supported recolor:
 5. Merge the `Mods` folder into your game's `Mods` folder.
 
 ### Grampleton Fields
+<sup>Tip: Note that this map may cause freezing during loading or long load times for some people.  If this happens to you, try removing this pack.</sup>
+
 If you want to install the optional large sandbox map:
 1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
