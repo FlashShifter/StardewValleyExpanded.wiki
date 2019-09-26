@@ -21,6 +21,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
   * [Multiplayer will not let other players join (IF2R)](#multiplayer-will-not-let-other-players-join-if2r)
   * [My mini map is the same](#my-mini-map-is-the-same)
+  * [My game won't open](#my-game-wont-open)
 * [Ask for help](#ask-for-help)
 
 ## Basics
@@ -110,6 +111,9 @@ Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set
 
 ### My mini map is the same
 NPC Map Locations is required for the mini/world map. Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
+
+### My game won't open
+If you are using a Mac OS and get an error such as `System.IO.FileNotFoundException: Could not find file "/Users/User/Library/Application Support/Steam/steamapps/common/Stardew Valley/Contents/Resources/Content/Maps/MenuTiles.xnb"`, then you have accidentally deleted your Content folder while installing/updating.  See [this page](https://stardewvalleywiki.com/Modding:Player_Guide/Troubleshooting#Reset_your_content_files) for information on how to reset your content files.  Make sure when installing this file on Mac that you hold the `Option` key the entire time you are dragging the folder over.  Note that the Content folder for SVE is only needed for a new game that does NOT have the `Skip Intro` box checked and will be not needed at all when Stardew Valley 1.4 comes out.
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
