@@ -26,7 +26,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 ## Basics
 ### Known bugs
-* Bushes are sometimes rendered 'invisible' in the new exterior maps during a season change. This bug is currently being addressed. The bushes become visible during the next season change, fixing itself.
+* Bushes are sometimes rendered 'invisible' in the new exterior maps during a season change. This bug is currently being addressed. The bushes become visible during the next season change, fixing itself. Typing world_bushreset in the SMAPI console is a temporary fix.
 
 * When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
