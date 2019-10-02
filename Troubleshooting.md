@@ -17,7 +17,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Double greenhouses (greenhouse drawn in default location in the water) (IF2R)](#double-greenhouses-greenhouse-drawn-in-default-location-in-the-water-if2r)
   * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
   * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
-  * [Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)](#can-enter-broken-greenhouse-or-farmhands-greenhouse-doesnt-get-repaired-if2r)
+  * [Greenhouse doesn't get repaired (IF2R)](#greenhouse-doesnt-get-repaired-if2r)
   * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
   * [Multiplayer will not let other players join (IF2R)](#multiplayer-will-not-let-other-players-join-if2r)
   * [My mini map is the same](#my-mini-map-is-the-same)
@@ -90,8 +90,8 @@ Check if you are using a mod that modifies the `houses` file, like a seasonal bu
 
 For HD Sprites, you can open its `config.json` and disable its `houses` edit from there. 
 
-### Can enter broken greenhouse, or farmhand's greenhouse doesn't get repaired (IF2R)
-The greenhouse's broken/fixed status should correctly reflect whether or not you've completed the relevant bundle, now. Make sure you're using version 1.1.4 or higher for the multiplayer fix, and that both players have installed all three parts of the IF2R download. If anyone is missing the `[TMX] Immersive Farm 2 Remastered` pack, the greenhouse won't work for them.
+### Greenhouse doesn't get repaired (IF2R)
+Make sure you've installed all three parts of the IF2R download, not just one folder. If any player is missing the `[TMX] Immersive Farm 2 Remastered` pack, the greenhouse won't work for them.
 
 ### Custom greenhouse interiors/exteriors (IF2R)
 
