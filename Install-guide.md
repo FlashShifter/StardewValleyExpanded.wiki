@@ -3,16 +3,14 @@
 This page helps install Stardew Valley Expanded manually. See also [[install instructions for the ModDrop mod manager|install guide (ModDrop)]]. A new save is recommended.
 
 ## Contents
-* [Mac Users Warning](#mac-users-warning)
 * [Installing SVE](#installing-sve)
   * [Required Mods](#required-mods)
   * [Main Mod](#main-mod)
+  * [Mac Users Warning](#mac-users-warning)
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
   * [Grampleton Fields](#grampleton-fields)
 * [Prepare an Existing Save](#prepare-an-existing-save)
-## Mac Users Warning
-**On MacOS, hold down the ```Option (or Alt) ⌥``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
 
 ## Installing SVE
 ### Required Mods
@@ -41,6 +39,9 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 <p align="center">
   <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/340622032456777731/621744181424947252/afterSVE.png">
 </p>
+
+### Mac Users Warning
+**On MacOS, hold down the ```Option (or Alt) ⌥``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
 
 ## Optional Files
 ### Immersive Farm 2 Remastered
