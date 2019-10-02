@@ -4,7 +4,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 ## Contents
 * [Mac Users Warning](#mac-users-warning)
-* [Install SVE](#install-sve)
+* [Installing SVE](#installing-sve)
   * [Required Mods](#required-mods)
   * [Main Mod](#main-mod)
 * [Optional Files](#optional-files)
@@ -32,7 +32,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   <img alt="No trailing numbers, no folders in folders, and NPC Map Locations is the SVE version." src="https://cdn.discordapp.com/attachments/340622032456777731/621744186630340609/beforeSVE.png">
 </p>
 
-### Install SVE
+### Main Mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
 3. **Open the downloaded folder before moving it to Mods.** The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
@@ -56,7 +56,7 @@ If you want to install the optional large sandbox map:
 1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
 
-## Prepare  an existing save
+## Prepare an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
