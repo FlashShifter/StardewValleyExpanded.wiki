@@ -4,8 +4,8 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 ## Contents
 * [Installing SVE](#installing-sve)
-  * [Required Mods](#required-mods)
-  * [Main Mod](#main-mod)
+  1. [Required Mods](#required-mods)
+  2. [Main Mod](#main-mod)
   * [Mac Users Warning](#mac-users-warning)
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
