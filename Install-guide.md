@@ -56,7 +56,7 @@ If you want to install the optional large sandbox map:
 1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
 
-## Prepare existing save
+## Prepare  an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
