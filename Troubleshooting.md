@@ -18,7 +18,6 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
   * [Greenhouse doesn't get repaired (IF2R)](#greenhouse-doesnt-get-repaired-if2r)
   * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
-  * [Multiplayer will not let other players join (IF2R)](#multiplayer-will-not-let-other-players-join-if2r)
   * [My mini map is the same](#my-mini-map-is-the-same)
   * [My game or save won't load](#my-game-or-save-wont-load)
 * [Ask for help](#ask-for-help)
@@ -104,9 +103,6 @@ That's it! Don't install the rest of the downloaded greenhouse mod, or you'll ge
 Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_houses.png`, and `winter_houses.png` in the overrides folder to use a custom greenhouse appearance. Just rename the files you have if necessary. (If this doesn't work, check the `[CP] Immersive Farm 2 Remastered/assets` folder for seasonal houses pngs and remove them. These are extra and should be removed in later versions.)
 
 **Note**: Seasonal greenhouse *maps* are not currently supported by this method. To use a seasonal greenhouse map like Spacious Greenhouse, or Pookachu's Seasonal Greenhouse, you'll also need to overwrite the `content.json` in the `[CP] Immersive Farm 2 Remastered` folder [with this one](https://cdn.discordapp.com/attachments/156109690059751424/609080138176659476/content.json). Naming scheme is `greenhouse_spring.tbin`, `greenhouse_summer.tbin`, etc.
-
-### Multiplayer will not let other players join (IF2R)
-Versions older than 1.0.6 of Immersive Farm 2 Remastered map didn't have pre-set cabin locations.  You can update to the latest version, or purchase the cabins from Robin before your friends join.
 
 ### My mini map is the same
 NPC Map Locations is required for the mini/world map. Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
