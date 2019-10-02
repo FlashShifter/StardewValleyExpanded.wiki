@@ -41,7 +41,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 </p>
 
 ### Mac Users Warning
-**On MacOS, hold down the ```Option (or Alt) ⌥``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
+**On MacOS, hold down the ```Option (or Alt) ⌥``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting. (See [Troubleshooting](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Troubleshooting#my-game-or-save-wont-load) for how to fix this!)
 
 <img alt="The location of the Option key." src="https://www.technouz.com/wp-content/uploads/2015/04/ALT-Option-Key-Mac.jpg">
 </p>
