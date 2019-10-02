@@ -62,6 +62,7 @@ If you're starting a new save (recommended), you're done! You can skip this sect
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
 2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
 3. Install [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269). Enter `world_bushreset` in the SMAPI console window. This will fix all of the bushes added to the game. If you skip this step, bushes will be all over the place and won't make sense.
-4. Grass won't spawn the first season.
+4. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
+5. Grass won't spawn the first season.
 
 Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
