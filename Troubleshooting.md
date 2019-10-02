@@ -9,14 +9,13 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [Recheck install instructions](#recheck-install-instructions)
 * [Common issues](#common-issues)
   * [...contains files, but none of them are manifest.json](#contains-files-but-none-of-them-are-manifestjson)
-  * [Trees/debris/grass/bushes are glitched everywhere](#Trees/debris/grass/bushes-are-glitched-everywhere)
+  * [Trees/debris/grass/bushes in wrong spots](#Treesdebrisgrassbushes-in-wrong-spots)
   * [A bush is blocking the Adventurer's Guild](#A-bush-is-blocking-the-Adventurer's-Guild)
-  * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-another-mods-that-change-maps-maps-loaded-twice)
+  * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-other-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps when inspecting](#stringsstringsfrommaps-when-inspecting)
   * [Double greenhouses (greenhouse drawn in default location in the water) (IF2R)](#double-greenhouses-greenhouse-drawn-in-default-location-in-the-water-if2r)
   * [Warp Problems from Forest, Bus Stop, Oasis etc (IF2R)](#warp-problems-with-forest-bus-stop-oasis-etc-if2r)
-  * [Grass around farm's dog house is a different color (IF2R)](#grass-around-farms-dog-house-is-a-different-color-if2r)
   * [Greenhouse doesn't get repaired (IF2R)](#greenhouse-doesnt-get-repaired-if2r)
   * [Custom greenhouse interiors/exteriors (IF2R)](#custom-greenhouse-interiorsexteriors-if2r)
   * [Multiplayer will not let other players join (IF2R)](#multiplayer-will-not-let-other-players-join-if2r)
@@ -52,11 +51,11 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 
 The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
 
-### Trees/debris/grass/bushes are glitched everywhere
-That happens when the vanilla maps are loaded or with pre-existing saves. You need to download [Instant Grow Trees](https://www.nexusmods.com/stardewvalley/mods/173) and [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269), play for one day, then enter <code>world_bushreset</code> into the SMAPI window to fix it. Unfortunately, nothing can be done about the grass not spawning except manually planting the grass yourself. Glitched debris and trees will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
+### Trees/debris/grass/bushes in wrong spots
+That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. If there is something not fixed by a bush reset, you may need to use 
 
 ### A bush is blocking the Adventurer's Guild
-This happens due to not replacing the town.xnb file within the contents folder of the game directory and watching the introduction cutscene. Use [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) to enter <code>world_bushreset</code> into the SMAPI window to fix this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
+This happens due to not replacing the town.xnb file within the contents folder of the game directory **and** watching the introduction cutscene. Use [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) to enter <code>world_bushreset</code> into the SMAPI window to fix this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
 
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
@@ -64,7 +63,7 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 (Note: replacing the SVE map files directly is not recommended, since that will break many SVE events that expect the SVE map layouts.)
 
 ### Town has pink flowers instead of buildings/crops
-Make sure you've installed Karmylla's Immersive Maps, that you've got the SVE Edition and not the original, and that you don't accidentally have both the original and SVE editions at the same time. If you've updated from an earlier version of Karmylla's maps, there may have been a folder name change that left you with two copies of the same mod, so removing the earlier version should fix that, too.
+Karmylla's Immersive Maps is bundled with SVE, but not loading. Make sure you do not have another mod trying to load the town maps, and that you have installed/updated all the required mods. Content Patcher must be version 1.9+. 
 
 ### Strings/StringsFromMaps when inspecting
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
