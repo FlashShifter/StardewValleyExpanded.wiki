@@ -1,16 +1,21 @@
 ← [[Home]]
 
-This page helps install Stardew Valley Expanded manually. See also [[install instructions for the ModDrop mod manager|install guide (ModDrop)]].
+This page helps install Stardew Valley Expanded manually. See also [[install instructions for the ModDrop mod manager|install guide (ModDrop)]]. A new save is recommended.
 
-## Before you start
-Be aware of the following:
-1. **Follow the entire guide, read each step carefully, and do them in the exact order shown.** Doing the steps in the wrong order or skipping steps is the most common reason problems occur.
-2. **Don't use a mod manager like Vortex.** This can't be installed the same way as most mods.
-3. **Don't use any mods that edit map layouts.** Many of these will not be compatible.  For more information, see the [[Troubleshooting section|troubleshooting]].
-4. **Open all unzipped folders before moving to Mods** If you unzip to a new folder instead of extracting directly, you often get a folder within a folder.  This can cause update issues.  For more information, see [this page](https://stardewvalleywiki.com/Modding:Player_Guide/Getting_Started#Install_mods).
-5. **On MacOS, hold down the Option key while merging folders.** Trying to merge without the option key will only give options for Skip and Replace, which can lead to file deletion.
+## Contents
+* [Mac Users Warning](#mac-users-warning)
+* [Install SVE](#install-sve)
+  * [Required Mods](#required-mods)
+  * [Main Mod](#main-mod)
+* [Optional Files](#optional-files)
+  * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
+  * [Grampleton Fields](#grampleton-fields)
+* [Prepare an Existing Save](#prepare-an-existing-save)
+## Mac Users Warning
+**On MacOS, hold down the Option key while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
 
-## Part I: install prerequisites
+## Installing SVE
+### Required Mods
 1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
@@ -27,11 +32,7 @@ Be aware of the following:
   <img alt="No trailing numbers, no folders in folders, and NPC Map Locations is the SVE version." src="https://cdn.discordapp.com/attachments/340622032456777731/621744186630340609/beforeSVE.png">
 </p>
 
-2. Install these mods if needed:
-   * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) _**OR**_
-   * [ ] [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
-
-## Part II: install the base mod
+### Install SVE
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
 3. **Open the downloaded folder before moving it to Mods.** The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
@@ -41,20 +42,12 @@ Be aware of the following:
   <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/340622032456777731/621744181424947252/afterSVE.png">
 </p>
 
-## Part III: install optional files
+## Optional Files
 ### Immersive Farm 2 Remastered
 If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
-1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Stardew Valley Expanded` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder.
+1. Download ['Immersive Farm 2 Remastered' under optional files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files). (Download this manually, not through a mod manager if you're using one.)
+2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Stardew Valley Expanded` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder. You need **all** of these folders installed!
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
-
-### Starblue or Eemie's recolor
-If you use (or want to use) a supported recolor:
-1. Install the recolor you prefer if you haven't already. ([Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) or [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050))
-2. Download the [Recolor Compatibility Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-3. Open the downloaded 'Recolor Compatibility Files' folder.
-4. Open the folder matching your installed recolor - **either** 'Eemie's Recolor' or 'Starblue Valley Recolor'
-5. Merge the `Mods` folder into your game's `Mods` folder.
 
 ### Grampleton Fields
 <sup>Tip: Note that this map may cause freezing during loading or long load times for some people.  If this happens to you, try removing this pack.</sup>
@@ -63,8 +56,8 @@ If you want to install the optional large sandbox map:
 1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
 
-## Part IV: prepare existing save
-If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
+## Prepare existing save
+If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
 2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
