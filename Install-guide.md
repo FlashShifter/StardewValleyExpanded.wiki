@@ -12,7 +12,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   * [Grampleton Fields](#grampleton-fields)
 * [Prepare an Existing Save](#prepare-an-existing-save)
 ## Mac Users Warning
-**On MacOS, hold down the '''Option (or Alt) ⌥ ''' while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
+**On MacOS, hold down the ```Option (or Alt) ⌥ ``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting!
 
 ## Installing SVE
 ### Required Mods
