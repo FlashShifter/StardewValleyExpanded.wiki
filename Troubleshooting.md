@@ -39,7 +39,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 **Incompatible Mods:**
 
-* _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis).
+* _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis). Edits to Sandy and the Wizard can be disabled in the LfL config file.
 
 * _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
 
