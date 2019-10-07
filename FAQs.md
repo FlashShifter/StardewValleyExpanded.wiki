@@ -13,6 +13,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
   * [Where is Sophia?](#where-are-sophia-andy-susan-and-the-jenkins)
   * [Where is the bat/mushroom cave on IF2R?](#Where-is-the-bat/mushroom-cave-on-IF2R?)
   * [How do I get to the Lost Woods?](#how-do-i-get-to-the-lost-woods)
+  * [How do I get to Sprite Spring?](#how-do-i-get-to-sprite-spring)
   * [I have some suggestions!](#i-have-suggestions)
 * [Something went wrong!](#something-went-wrong)
 
