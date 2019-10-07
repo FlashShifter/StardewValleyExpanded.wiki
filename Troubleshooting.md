@@ -57,7 +57,7 @@ That happens when maps are changed mid-save - see [Prepare an existing save](htt
 ### A bush is blocking the Adventurer's Guild
 This happens due to not replacing the town.xnb file within the contents folder of the game directory **and** watching the introduction cutscene. Use [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) to enter <code>world_bushreset</code> into the SMAPI window to fix this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
 
-###Gunther isn't giving me the Sewer Key
+### Gunther isn't giving me the Sewer Key
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. The conditions to receive the key are: Be in year 2, reach level 120 in the mines, see Krobus' bus stop event. Enter the Adventurer's Guild when these conditions are met.
 
 ### Conflicts with other mods that change maps, maps loaded twice
