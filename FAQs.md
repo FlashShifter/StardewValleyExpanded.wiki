@@ -11,8 +11,8 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
   * [Can you make SVE compatible with mod X?](#can-you-make-sve-compatible-with-mod-x)
 * [Content](#content)
   * [Where is Sophia?](#where-are-sophia-andy-susan-and-the-jenkins)
+  * [Where is the bat/mushroom cave on IF2R?](#Where-is-the-bat/mushroom-cave-on-IF2R?)
   * [How do I get to the Lost Woods?](#how-do-i-get-to-the-lost-woods)
-  * [Why aren't you showing the Desert map?](#why-arent-you-showing-the-desert-map)
   * [I have some suggestions!](#i-have-suggestions)
 * [Something went wrong!](#something-went-wrong)
 
