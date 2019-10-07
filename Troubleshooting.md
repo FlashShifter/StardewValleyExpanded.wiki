@@ -42,6 +42,8 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 * _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
 
+* _HD Sprites_: Causes load issues and texture glitches.
+
 
 ### Recheck install instructions, update required mods
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
