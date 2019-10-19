@@ -11,7 +11,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
   * [Can you make SVE compatible with mod X?](#can-you-make-sve-compatible-with-mod-x)
 * [Content](#content)
   * [Where is Sophia?](#where-are-sophia-andy-susan-and-the-jenkins)
-  * [Where is the bat/mushroom cave on IF2R?](#Where-is-the-bat-mushroom-cave-on-IF2R?)
+  * [Where is the bat/mushroom cave on IF2R?](#Where-is-the-mushroom-cave-on-IF2R?)
   * [How do I get to the Lost Woods?](#how-do-i-get-to-the-lost-woods)
   * [How do I get to Sprite Spring?](#how-do-i-get-to-sprite-spring)
   * [I have some suggestions!](#i-have-some-suggestions)
@@ -40,7 +40,7 @@ I plan to make compatibility patches for several mods, and authors are welcome t
 ### Where is Sophia?
 She will be added in a future version of SVE. Development of SVE is still on-going!
 
-### Where's the bat/mushroom cave on IF2R?
+### Where's the mushroom cave on IF2R?
 South east!
 
 ### How do I get to the Lost Woods?
