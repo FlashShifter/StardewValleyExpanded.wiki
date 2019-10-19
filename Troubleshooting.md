@@ -62,6 +62,8 @@ This happens due to not replacing the town.xnb file within the contents folder o
 ### Gunther isn't giving me the Sewer Key
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. The conditions to receive the key are: Be in year 2, reach level 120 in the mines, see Krobus' bus stop event. Enter the Adventurer's Guild when these conditions are met.
 
+It's possible to skip this cutscene by mistake and get stuck without the key - if you think this may have happened to you, try typing `patch summary` directly into the SMAPI console, and then checking the `HasSeenEvent` section. If `1090501` is in the list, you can use the command `debug event AdventureGuild 4` to force the scene to replay. (It's best if you do this outside the Guild.)
+
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
 
