@@ -53,6 +53,6 @@ You can reset your game files. SMAPI mods won't be affected.
 * [Instructions for GOG Galaxy](https://support.gog.com/hc/en-us/articles/212807405)
 
 ## Continuing your save
-1. If you kept Entoarox Framework from the SVE install, you can enter ‘world_bushreset’ in the SMAPI console window. This will fix all the bushes added to the game. You can install EF from here.
-2. You may need a no clip mod such as Passable Objects to reach anything remaining that is otherwise inaccessible.
-3. If you’re married to a custom NPC, you need Stardew Valley Save Editor to edit your marriage info. 
+1. If you kept [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) from the SVE install, you can enter `world_bushreset` in the SMAPI console window. This will fix all the bushes added to the game.
+2. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible.
+3. If you’re married to a custom NPC, you may need [Stardew Valley Save Editor](https://www.nexusmods.com/stardewvalley/mods/127) to edit your marriage info. 
