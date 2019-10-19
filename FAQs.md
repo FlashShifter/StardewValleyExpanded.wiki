@@ -40,7 +40,7 @@ I plan to make compatibility patches for several mods, and authors are welcome t
 ### Where is Sophia?
 She will be added in a future version of SVE. Development of SVE is still on-going!
 
-### Where's the mushroom cave on IF2R?
+### Where is the mushroom cave on IF2R?
 South east!
 
 ### How do I get to the Lost Woods?
