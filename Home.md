@@ -8,4 +8,7 @@
 ## Content
 _TODO_
 
+## Uninstall
+* [[Uninstall SVE|Uninstall guide]]
+
 <sub>see also: [wiki history](https://github.com/FlashShifter/StardewValleyExpanded/wiki/_history).</sub>
