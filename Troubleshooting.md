@@ -11,7 +11,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [...contains files, but none of them are manifest.json](#contains-files-but-none-of-them-are-manifestjson)
   * [Trees/debris/grass/bushes in wrong spots](#Treesdebrisgrassbushes-in-wrong-spots)
   * [A bush is blocking the Adventurer's Guild](#A-bush-is-blocking-the-Adventurer's-Guild)
-  * [Gunther isn't giving me the Sewer Key](#Gunther-isn't-giving-me-the-Sewer-Key)
+  * [Gunther isn't giving me the Sewer Key](#Gunther-isnt-giving-me-the-Sewer-Key)
   * [Conflicts with other mods that change maps, maps loaded twice](#conflicts-with-other-mods-that-change-maps-maps-loaded-twice)
   * [Town has pink flowers instead of buildings/crops](#town-has-pink-flowers-instead-of-buildingscrops)
   * [Strings/StringsFromMaps when inspecting](#stringsstringsfrommaps-when-inspecting)
