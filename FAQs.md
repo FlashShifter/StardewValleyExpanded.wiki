@@ -14,6 +14,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
   * [Where is the bat/mushroom cave on IF2R?](#Where-is-the-mushroom-cave-on-IF2R)
   * [How do I get to the Lost Woods?](#how-do-i-get-to-the-lost-woods)
   * [How do I get to Sprite Spring?](#how-do-i-get-to-sprite-spring)
+  * [How do I get to Grampleton?](how-do-i-get-to-grampleton)
   * [I have some suggestions!](#i-have-some-suggestions)
 * [Something went wrong!](#something-went-wrong)
 
@@ -48,6 +49,9 @@ There's a certain stone slab somewhere in Cindersap Forest...
 
 ### How do I get to Sprite Spring?
 Somewhere deep within Forest West...
+
+### How do I get to Grampleton?
+The town of Grampleton is not yet available to play!
 
 ### I have some suggestions!
 I'm completely open to suggestions and feedback! I made this mod not just for me, but for the Stardew Valley community. Feel free to post suggestions on the mod page or to PM me.
