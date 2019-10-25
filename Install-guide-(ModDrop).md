@@ -18,7 +18,6 @@ Be aware of the following:
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
-   * [ ] [Karmylla's Immersive Map Edits﻿](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
    * [ ] [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
@@ -32,8 +31,6 @@ Be aware of the following:
 8. You should see a _Conflicts detected!_ screen. Resolve all conflicts by choosing Immersive Farm 2 (if available) else Stardew Valley Expanded.
 
 ## Part II: install compatibility files
-### Immersive Farm 2
-If you want to use Immersive Farm 2 (a new farm layout): the download has a folder named `Fixed Greenhouse Tilesheets`. When you repair your Greenhouse in-game, drag and drop these files into the Immersive Farm 2 assets folder. It will override the four custom sprite sheets, changing the broken Greenhouse to the fixed version. See [[troubleshooting]] for more info.
 
 ### Starblue Valley recolor
 See [[Starblue Valley recolor|Install guide#starblue valley recolor]] in the manual install guide. (This can't be installed through ModDrop due to how the download is structured.)
