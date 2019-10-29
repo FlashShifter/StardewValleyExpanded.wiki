@@ -10,6 +10,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
   * [Grampleton Fields](#grampleton-fields)
+  * [Seasonal Touches](#seasonal-touches)
 * [Prepare an Existing Save](#prepare-an-existing-save)
 
 ## Installing SVE
@@ -59,6 +60,15 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 If you want to install the optional large sandbox map:
 1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
 2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
+
+### Seasonal Touches
+If you use a supported recolor:
+
+1. Install the recolor you prefer if you haven't already. ([Unofficial Starblue Valley Update](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley)﻿ or [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050))
+2. Download the Recolor Compatibility Files.
+3. Open the downloaded 'Recolor Compatibility Files' folder.
+4. Open the folder matching your installed recolor - either 'Eemie's Recolor' or 'Starblue Valley Recolor'
+5. Merge the Mods folder into your game's Mods folder.
 
 ## Prepare an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
