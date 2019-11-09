@@ -21,14 +21,15 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
-   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
+   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
+   * [ ] [Karmylla's Immersive Maps - SVE EDITION](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
    * [ ] [NPC Map Locations﻿](https://www.nexusmods.com/stardewvalley/mods/239) SVE Version.
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations is the SVE version." src="https://cdn.discordapp.com/attachments/340622032456777731/621744186630340609/beforeSVE.png">
+  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://camo.githubusercontent.com/964d6939589542df8e5dab78a80e38c2a250baf9/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334303632323033323435363737373733312f3630363532373032373539313234393933302f6265666f72657376652e6a7067">
 </p>
 
 ### Main Mod
