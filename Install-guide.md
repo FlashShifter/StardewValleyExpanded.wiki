@@ -29,7 +29,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://camo.githubusercontent.com/964d6939589542df8e5dab78a80e38c2a250baf9/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334303632323033323435363737373733312f3630363532373032373539313234393933302f6265666f72657376652e6a7067">
+  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://i.imgur.com/1nLZqIz.png">
 </p>
 
 ### Main Mod
@@ -39,7 +39,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/340622032456777731/621744181424947252/afterSVE.png">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/DOFYkdg.png">
 </p>
 
 ### Mac Users Warning
@@ -54,6 +54,11 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 1. Download ['Immersive Farm 2 Remastered' under Main Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files). (Download this manually, not through a mod manager if you're using one.)
 2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Immersive Farm 2 Remastered` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder. You need **all** of these folders installed!
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
+
+**After installing the optional IF2R mod, your Mods folder should look like this:**
+<p align="center">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/73nU9zY.png">
+</p>
 
 ### Grampleton Fields
 <sup>Tip: Note that this map may cause freezing during loading or long load times for some people.  If this happens to you, try removing this pack.</sup>
