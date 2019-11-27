@@ -15,7 +15,6 @@ Be aware of the following:
 3. If you already have mods installed, click _Advanced Tools > Import From Folder_ to import them.
 4. Download _all_ of these mods into a separate folder. (Don't unzip them or put them in `Mods`!)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
-   * [ ] [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269)
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
