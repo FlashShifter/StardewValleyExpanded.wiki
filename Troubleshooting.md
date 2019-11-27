@@ -25,7 +25,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 ## Basics
 ### Known bugs
-* Bushes are sometimes rendered 'invisible' in the new exterior maps during a season change. This bug is currently being addressed. The bushes become visible during the next season change, fixing itself. Typing world_bushreset in the SMAPI console is a temporary fix.
+* Bushes are sometimes rendered 'invisible' in the new exterior maps during a season change. This bug is currently being addressed. The bushes become visible during the next season change, fixing itself. Using Reset Terrain Features to reset the bushes is a temporary fix.
 
 * When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
@@ -34,7 +34,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 * _Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
-* _Interior Building Maps_: Mines, Skull Cavern, AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
+* _Interior Building Maps_: Mines, Skull Cavern, AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JojaMart, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
 
 **Incompatible Mods:**
 
@@ -57,7 +57,7 @@ The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folder
 That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. 
 
 ### A bush is blocking the Adventurer's Guild
-This happens due to not replacing the town.xnb file within the contents folder of the game directory **and** watching the introduction cutscene. Use [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269) to enter <code>world_bushreset</code> into the SMAPI window to fix this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
+See [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for info on fixing this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
 
 ### Gunther isn't giving me the Sewer Key
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. The conditions to receive the key are: Be in year 2, reach level 120 in the mines, see Krobus' bus stop event. Enter the Adventurer's Guild when these conditions are met.
@@ -70,7 +70,7 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 (Note: replacing the SVE map files directly is not recommended, since that will break many SVE events that expect the SVE map layouts.)
 
 ### Town has pink flowers instead of buildings/crops
-Karmylla's Immersive Maps is bundled with SVE, but not loading. Make sure you do not have another mod trying to load the town maps, and that you have installed/updated all the required mods. Content Patcher must be version 1.9+. 
+Karmylla's Immersive Maps is installed, but not loading. Make sure you do not have another mod trying to load the town maps, and that you have installed/updated all the required mods. Content Patcher must be version 1.9+. 
 
 ### Strings/StringsFromMaps when inspecting
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
@@ -116,11 +116,10 @@ Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_h
 NPC Map Locations is required for the mini/world map.  There are two versions of this mod, make sure to grab the one labeled `SVE Edition`.  Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
 ### My game or save won't load
-If you are using a Mac OS and get an error such as `System.IO.FileNotFoundException: Could not find file "/Users/User/Library/Application Support/Steam/steamapps/common/Stardew Valley/Contents/Resources/Content/Maps/MenuTiles.xnb"`, then you have accidentally deleted your Content folder while installing/updating.  See [this page](https://stardewvalleywiki.com/Modding:Player_Guide/Troubleshooting#Reset_your_content_files) for information on how to reset your content files.  Make sure when installing this file on Mac that you hold the `Option` key the entire time you are dragging the folder over.  Note that the Content folder for SVE is only needed for a new game that does NOT have the `Skip Intro` box checked and will be not needed at all when Stardew Valley 1.4 comes out.
 
-If your save will not load, you may have one of two issues: a problem with one of the custom NPCs OR you have installed the optional Grampleton Fields pack.  The most common situation for the NPCs is when you have married an SVE NPC and then remove them from the game.  See [this page](https://stardewvalleywiki.com/Saves#Remove_an_NPC) for information on how to edit your save to remove their data.  This will not remove the friendship data unless you also do the second step, so you can always reinstall the NPC in the future if you wish.
+If your save will not load, you may have one of two issues: a problem with one of the custom NPCs OR you have installed the old Grampleton Fields pack.  The most common situation for the NPCs is when you have married an SVE NPC and then remove them from the game.  See [this page](https://stardewvalleywiki.com/Saves#Remove_an_NPC) for information on how to edit your save to remove their data.  This will not remove the friendship data unless you also do the second step, so you can always reinstall the NPC in the future if you wish.
 
-For Grampleton Fields, this map is known to cause infinite loading screens or extremely long load times.  Try removing the pack to see if the freeze goes away.
+For Grampleton Fields, this map is known to cause infinite loading screens or extremely long load times.  It has been removed from SVE 1.7+.  Try removing the pack to see if the freeze goes away.
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
