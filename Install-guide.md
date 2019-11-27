@@ -60,13 +60,6 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
   <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/73nU9zY.png">
 </p>
 
-### Grampleton Fields
-<sup>Tip: Note that this map may cause freezing during loading or long load times for some people.  If this happens to you, try removing this pack.</sup>
-
-If you want to install the optional large sandbox map:
-1. Download ['Grampleton Fields' under Optional Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files).
-2. Drag the `[TMX] Grampleton Fields` folder into your Mods folder.
-
 ### Seasonal Touches
 If you use a supported recolor:
 
@@ -81,7 +74,7 @@ If you're starting a new save (recommended), you're done! You can skip this sect
 
 1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
 2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
-3. Install [Entoarox Framework](https://www.nexusmods.com/stardewvalley/mods/2269). Enter `world_bushreset` in the SMAPI console window. This will fix all of the bushes added to the game. If you skip this step, bushes will be all over the place and won't make sense.
+3. Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715). See the mod description for instructions on opening the menu.  Reset all trees and bushes using the mod. If you skip this step, bushes will be all over the place and won't make sense.
 4. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
 5. Grass won't spawn the first season.
 
