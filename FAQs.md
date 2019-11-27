@@ -23,7 +23,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
 See the [[install guide]].
 
 ### Will SVE be updated for Stardew Valley 1.4?
-Yes.
+Update is live!
 
 ### Does SVE work in multiplayer?
 Yes!
