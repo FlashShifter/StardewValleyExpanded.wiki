@@ -28,7 +28,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://i.imgur.com/1nLZqIz.png">
+  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://cdn.discordapp.com/attachments/566698351806906386/649050115373400124/1.PNG">
 </p>
 
 ### Main Mod
@@ -38,7 +38,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/DOFYkdg.png">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/566698351806906386/649050156796477460/2.PNG">
 </p>
 
 ### Mac Users Warning
@@ -56,7 +56,7 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 
 **After installing the optional IF2R mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/73nU9zY.png">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/566698351806906386/649050181085429783/3.PNG">
 </p>
 
 ### Seasonal Touches
