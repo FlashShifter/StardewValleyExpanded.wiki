@@ -9,7 +9,6 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   * [Mac Users Warning](#mac-users-warning)
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
-  * [Grampleton Fields](#grampleton-fields)
   * [Seasonal Touches](#seasonal-touches)
 * [Prepare an Existing Save](#prepare-an-existing-save)
 
