@@ -6,7 +6,6 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 * [Installing SVE](#installing-sve)
   1. [Required Mods](#required-mods)
   2. [Main Mod](#main-mod)
-  * [Mac Users Warning](#mac-users-warning)
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
   * [Seasonal Touches](#seasonal-touches)
@@ -32,19 +31,13 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 </p>
 
 ### Main Mod
-1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).
+1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).  Open the Mods folder inside there.
 2. [Download this mod from Nexus](https://www.nexusmods.com/stardewvalley/mods/3753).
-3. **Open the downloaded folder before moving it to Mods.** The download contains two folders: `Content` and `Mods`. Copy everything **inside** those into the equivalent ones in your game folder, overwriting any existing files.<br /><br /><sup>Tip: On MacOS, the `Content` folder is at `/Applications/Stardew Valley.app/Resources/Content` (GOG) or `~/Library/Application Support/Steam/SteamApps/common/Stardew Valley/Contents/Resources/Content` (Steam).</sup>
+3. **Open the downloaded folder before moving it to Mods.** The download contains many folders. Copy **all** of those folders into your Mods folder.
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
   <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://cdn.discordapp.com/attachments/566698351806906386/649050156796477460/2.PNG">
-</p>
-
-### Mac Users Warning
-**On MacOS, hold down the ```Option (or Alt) ⌥``` while merging folders.** Trying to merge without the option key will only give options for `Skip` and `Replace`. Choosing `Replace` instead of `Merge` will delete your game files and prevent your game from starting. (See [Troubleshooting](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Troubleshooting#my-game-or-save-wont-load) for how to fix this!)
-<p align="center">
-<img alt="The location of the Option key." src="https://www.technouz.com/wp-content/uploads/2015/04/ALT-Option-Key-Mac.jpg" width="350">
 </p>
 
 ## Optional Files
