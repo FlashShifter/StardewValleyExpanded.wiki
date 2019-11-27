@@ -10,6 +10,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
   * [Seasonal Touches](#seasonal-touches)
 * [Prepare an Existing Save](#prepare-an-existing-save)
+* [Updating SVE](#updating-sve)
 
 ## Installing SVE
 ### Required Mods
@@ -71,3 +72,6 @@ If you're starting a new save (recommended), you're done! You can skip this sect
 5. Grass won't spawn the first season.
 
 Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
+
+## Updating SVE
+If updating to 1.7+, please remove all previous files and follow the updated install guide.  Many files were changed and new mods are required with this version onwards.
