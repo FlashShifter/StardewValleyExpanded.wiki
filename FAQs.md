@@ -44,6 +44,9 @@ She will be added in a future version of SVE. Development of SVE is still on-goi
 ### Where is the mushroom cave on IF2R?
 South east!
 
+See this image for details of the IF2R layout, including the location of the farm cave.
+[Immersive Farm 2 Remastered full farm shot, with some areas blurred out near the bottom.  Each area has a small text label describing its intended purpose, such as animal and crop areas.](https://cdn.discordapp.com/attachments/620436058429194240/653060035118628864/Stardew_Valley_Immersive_Farm_mod_Map_-_Imgur.jpg)
+
 ### How do I get to the Lost Woods?
 There's a certain stone slab somewhere in Cindersap Forest...
 
