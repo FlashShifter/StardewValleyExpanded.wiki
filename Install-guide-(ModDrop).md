@@ -19,7 +19,6 @@ Be aware of the following:
    * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
    * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
    * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
-   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849?tab=files)
    * [ ] [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
