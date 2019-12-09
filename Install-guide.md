@@ -20,7 +20,6 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
    * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
    * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
-   * [ ] [Custom NPC Fixes](https://www.nexusmods.com/stardewvalley/mods/3849)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Karmylla's Immersive Maps](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
