@@ -60,9 +60,9 @@ That happens when maps are changed mid-save - see [Prepare an existing save](htt
 See [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for info on fixing this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
 
 ### Gunther isn't giving me the Sewer Key
-In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. The conditions to receive the key are: Be in year 2, reach level 120 in the mines, see Krobus' bus stop event. Enter the Adventurer's Guild when these conditions are met.
+In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 5 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
 
-It's possible to skip this cutscene by mistake and get stuck without the key - if you think this may have happened to you, try typing `patch summary` directly into the SMAPI console, and then checking the `HasSeenEvent` section. If `1090501` is in the list, you can use the command `debug event AdventureGuild 4 0` to force the scene to replay. (It's best if you do this outside the Guild.)
+It's possible to skip this cutscene by mistake and get stuck without the key - if you think this may have happened to you, try typing `patch summary` directly into the SMAPI console, and then checking the `HasSeenEvent` section. If `1090501` is in the list, you can use the command `debug ebi 1090501` to force the scene to replay. (It's best if you do this outside the Guild.)
 
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
