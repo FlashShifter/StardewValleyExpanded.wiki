@@ -21,7 +21,6 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
    * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
-   * [ ] [Karmylla's Immersive Maps](https://www.nexusmods.com/stardewvalley/mods/1149)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed:**
