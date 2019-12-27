@@ -23,7 +23,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 
-**Your Mods folder should now look something like this, plus any additional mods you may have installed:**
+**Your Mods folder should now look something like this, plus any additional mods you may have installed. Ignore Karmylla's Immersive Maps folder. Picture needs to be updated:**
 <p align="center">
   <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://cdn.discordapp.com/attachments/566698351806906386/649050115373400124/1.PNG">
 </p>
