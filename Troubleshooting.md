@@ -25,12 +25,13 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 ## Basics
 ### Known bugs
-* Bushes are sometimes rendered 'invisible' in the new exterior maps during a season change. This bug is currently being addressed. The bushes become visible during the next season change, fixing itself. Using Reset Terrain Features to reset the bushes is a temporary fix.
-
+* Crops aren't watered by rain in the eastern town crop field.
+* Farmhands during multiplayer can't see custom NPCs at festivals and map unlocks aren't available for them.
+* Custom NPCs can't dance at the flower festival.
 * When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
-**Any mods that replace these maps are incompatible:**
+**Mods that replace any of these maps are incompatible:**
 
 * _Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
@@ -43,7 +44,6 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
 
 * _HD Sprites_: Causes load issues and texture glitches.
-
 
 ### Recheck install instructions, update required mods
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
