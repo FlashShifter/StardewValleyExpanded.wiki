@@ -38,7 +38,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * _Interior Building Maps_: Mines, Skull Cavern, AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JojaMart, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
 
 **Incompatible Mods:**
-
+* _Karmylla's Immersive Maps_: KIM edits the town and all interior maps. Since SVE no longer uses it, they aren't compatible with one another.
 * _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis). Edits to Sandy and the Wizard can be disabled in the LfL config file.
 
 * _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
@@ -51,7 +51,7 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 ## Common issues
 ### ...contains files, but none of them are manifest.json
 
-The `Stardew Valley Expanded` folder doesn't itself go into mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
+The `Stardew Valley Expanded` folder doesn't itself go into Mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
 
 ### Trees/debris/grass/bushes in wrong spots
 That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. 
@@ -63,12 +63,9 @@ See [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpa
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 5 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
 
 ### Conflicts with other mods that change maps, maps loaded twice
-SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. Karmylla's maps replace the town map and all vanilla interiors, and if another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
+SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. If another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
 
 (Note: replacing the SVE map files directly is not recommended, since that will break many SVE events that expect the SVE map layouts.)
-
-### Town has pink flowers instead of buildings/crops
-Karmylla's Immersive Maps is installed, but not loading. Make sure you do not have another mod trying to load the town maps, and that you have installed/updated all the required mods. Content Patcher must be version 1.9+. 
 
 ### Strings/StringsFromMaps when inspecting
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
