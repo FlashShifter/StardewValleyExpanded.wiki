@@ -22,7 +22,6 @@ Be aware of the following:
    * [ ] [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
-   * [ ] [Karmylla's Immersive Maps](https://www.nexusmods.com/stardewvalley/mods/1149)
 5. Also download these mods if needed:
    * [ ] [Immersive Farm 2 Remastered](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files) (if you want to use the Remastered Immersive Farm 2 map)
    * [ ] [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor) OR [Eemie's Map Recolour For CP](https://www.nexusmods.com/stardewvalley/mods/2050) (if you want to use eemie's recolor)
