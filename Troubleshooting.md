@@ -26,9 +26,10 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 ## Basics
 ### Known bugs
 * Crops aren't watered by rain in the eastern town crop field.
-* Farmhands during multiplayer can't see custom NPCs at festivals and map unlocks aren't available for them.
-* Custom NPCs can't dance at the flower festival.
-* When added to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
+* Farmhands during multiplayer can't see custom NPCs at festivals.
+* SVE characters don't dance at the flower festival.
+* When married to a SVE character, their dialogue box doesn't open for the day (not common).
+* When SVE is installed to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
 **Mods that replace any of these maps are incompatible:**
