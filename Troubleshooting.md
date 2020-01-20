@@ -32,11 +32,13 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * When SVE is installed to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
 
 ### Incompatible mods
-**Mods that replace any of these maps are incompatible:**
+**Mods that replace or move major features of any of these maps are incompatible:**
 
 * _Exterior Maps_: Town, Forest, Backwoods, Beach, Mountain, Railroad, Summit, Desert, Skull Cavern, and any festival maps. If you use Immersive Farm 2 Remastered, that list also includes Bus Stop, Greenhouse and Farm Cave.
 
 * _Interior Building Maps_: Mines, Skull Cavern, AdventureGuild, AnimalShop, ArchaeologyHouse, Blacksmith, Club, ElliottHouse, FishShop, HaleyHouse, HarveyRoom, Hospital, JojaMart, JoshHouse, LeahHouse, ManorHouse, Saloon, SamHouse, SandyHouse, ScienceHouse, SebastianRoom, SeedShop, Trailer, Trailer_big, WitchHut, WizardHouse and WizardHouseBasement.
+
+Minor edits may or may not work, depending on what they change - SVE's events are scripted around its own maps, and mods that change them may cause issues you won't see until later. 
 
 **Incompatible Mods:**
 * _Karmylla's Immersive Maps_: KIM edits the town and all interior maps. Since SVE no longer uses it, they aren't compatible with one another.
@@ -113,9 +115,9 @@ NPC Map Locations is required for the mini/world map.  There are two versions of
 
 ### My game or save won't load
 
-If your save will not load, you may have one of two issues: a problem with one of the custom NPCs OR you have installed the old Grampleton Fields pack.  The most common situation for the NPCs is when you have married an SVE NPC and then remove them from the game.  See [this page](https://stardewvalleywiki.com/Saves#Remove_an_NPC) for information on how to edit your save to remove their data.  This will not remove the friendship data unless you also do the second step, so you can always reinstall the NPC in the future if you wish.
+Check that you aren't using map mods that are incompatible with SVE or that might cause SVE's maps not to load. The custom NPCs need to be able to path to the custom locations, and the game can crash if they no longer have any way of getting there.
 
-For Grampleton Fields, this map is known to cause infinite loading screens or extremely long load times.  It has been removed from SVE 1.7+.  Try removing the pack to see if the freeze goes away.
+In older versions, the Grampleton Fields add-on pack was a common cause of infinite loading and lag. It's no longer available on the Nexus page, and removing it if still installed may help. Uninstalling NPCs may cause unpredictable behaviour, but SMAPI versions 3.0 and up should strip them out of your save automatically if needed.
 
 ## Ask for help
-If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the mod page or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://log.smapi.io/).**
+If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the [mod page](https://www.nexusmods.com/stardewvalley/mods/3753?tab=posts), the [SVE subreddit](https://www.reddit.com/r/StardewValleyExpanded/) or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://smapi.io/log).**
