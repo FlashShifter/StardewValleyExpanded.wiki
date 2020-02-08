@@ -21,7 +21,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
 See the [[install guide]].
 
 ### Does SVE work in multiplayer?
-Yes, but there are limitations with map patching and custom NPCs. Farmhands can't see custom NPCs at festivals and map unlocks are not available.
+Yes, but there are limitations with custom NPCs. Farmhands can't see custom NPCs at festivals and can't marry them (causes crashes).
 
 ### Does SVE work with the Looking for Love mod?
 Not at this moment.
