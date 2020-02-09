@@ -60,7 +60,7 @@ The `Stardew Valley Expanded` folder doesn't itself go into Mods - it has folder
 That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. 
 
 ### A bush is blocking the Adventurer's Guild
-See [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for info on fixing this issue. Glitched debris in the community keg/barrel area and by the Joja truck will need to be manually removed via debug mode or [No Clip](https://www.nexusmods.com/stardewvalley/mods/2820).
+Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715) and follower the documentation on how to reset bushes/debris/trees. This happens when SVE isn't installed correctly, conflicting mods are loading the town map, or SVE is being installed on a preexisting save.
 
 ### Gunther isn't giving me the Sewer Key
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 5 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
