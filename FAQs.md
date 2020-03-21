@@ -5,7 +5,6 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
 ## Contents
 * [General](#general)
   * [How do I install SVE?](#how-do-i-install-sve)
-  * [Will SVE be updated for Stardew Valley 1.4?](#will-sve-be-updated-for-stardew-valley-14)
   * [Does SVE work in multiplayer?](#does-sve-work-in-multiplayer)
   * [Can you make SVE compatible with mod X?](#can-you-make-sve-compatible-with-mod-x)
 * [Content](#content)
