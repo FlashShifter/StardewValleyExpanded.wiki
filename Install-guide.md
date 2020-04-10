@@ -52,11 +52,8 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 ## Prepare an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
-1. If you previously used Farm Type Manager, delete your character's data file so SVE's new forage locations are added (or manually update the data file to keep your custom forage settings).
-2. Install [Instant Grow Trees﻿](https://www.nexusmods.com/stardewvalley/mods/173), play one in-game day to grow all trees added to the game, and (optionally) remove the mod. If you skip this step, it will take roughly 30 in-game days for the new trees to grow.
-3. Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715). See the mod description for instructions on opening the menu.  Reset all trees and bushes using the mod. If you skip this step, bushes will be all over the place and won't make sense.
-4. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
-5. Grass won't spawn the first season.
+1. Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715). See the mod description for instructions on opening the menu.  Reset all trees and bushes using the mod. If you skip this step, bushes will be all over the place and won't make sense.
+2. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
 
 Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
 
