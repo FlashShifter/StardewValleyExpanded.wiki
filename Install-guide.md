@@ -35,7 +35,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/cGRREjd.png" width="315px">
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/YOfaDPo.png" width="315px">
 </p>
 
 ## Optional Files
@@ -44,6 +44,10 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 1. Download ['Immersive Farm 2 Remastered' under Main Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files). (Download this manually, not through a mod manager if you're using one.)
 2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Immersive Farm 2 Remastered` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder. You need **all** of these folders installed!
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
+
+**After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
+<p align="center">
+<img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/dhD4x2z.png" width="315px">
 
 ## Prepare an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
