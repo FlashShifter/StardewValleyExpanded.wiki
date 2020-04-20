@@ -27,9 +27,7 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 ### Known bugs
 * Crops aren't watered by rain in the eastern town crop field.
 * Farmhands during multiplayer can't see custom NPCs at festivals.
-* SVE characters don't dance at the flower festival.
-* When married to a SVE character, their dialogue box doesn't open for the day (not common).
-* When SVE is installed to an existing save, grass won't spawn outside the farm. Unfortunately there's no current fix, beyond planting grass yourself.
+* Farmhands marrying a custom character crashes the game.
 
 ### Incompatible mods
 **Mods that replace or move major features of any of these maps are incompatible:**
@@ -42,9 +40,6 @@ Minor edits may or may not work, depending on what they change - SVE's events ar
 
 **Incompatible Mods:**
 * _Karmylla's Immersive Maps_: KIM edits the town and all interior maps. Since SVE no longer uses it, they aren't compatible with one another.
-* _Looking For Love_: This mod patches interiors such as the Wizard's tower and the Oasis. This incompatibility will cause players to warp into incorrect coordinates (back of wizard's house and middle of the body of water at the oasis). Edits to Sandy and the Wizard can be disabled in the LfL config file.
-
-* _Extended Mine Carts_: Some warps teleport players inside of buildings objects, preventing movement.
 
 * _HD Sprites_: Causes load issues and texture glitches.
 
