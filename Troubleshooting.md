@@ -28,6 +28,8 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 * Crops aren't watered by rain in the eastern town crop field.
 * Farmhands during multiplayer can't see custom NPCs at festivals.
 * Farmhands marrying a custom character crashes the game.
+* The summit doesn't render correctly on the Android platform.
+* SVE spouse rooms are a black void on the Android platform.
 
 ### Incompatible mods
 **Mods that replace or move major features of any of these maps are incompatible:**
