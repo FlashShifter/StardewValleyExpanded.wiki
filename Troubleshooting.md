@@ -41,7 +41,7 @@ Minor edits may or may not work, depending on what they change - SVE's events ar
 **Incompatible Mods:**
 * _Karmylla's Immersive Maps_: KIM edits the town and all interior maps. Since SVE no longer uses it, they aren't compatible with one another.
 
-*_Stardew Valley Reimagined_: Edits many of the same vanilla exterior maps SVE also changes.
+* _Stardew Valley Reimagined_: Edits many of the same vanilla exterior maps SVE also changes.
 
 * _HD Sprites_: Causes load issues and texture glitches.
 
