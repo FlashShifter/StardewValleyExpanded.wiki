@@ -47,6 +47,8 @@ Minor edits may or may not work, depending on what they change - SVE's events ar
 
 * _HD Sprites_: Causes load issues and texture glitches.
 
+* _Farmhouse Redone_: Causes a crash in the farmhouse.
+
 ### Recheck install instructions, update required mods
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
 
