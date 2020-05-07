@@ -6,8 +6,7 @@ This page helps uninstall Stardew Valley Expanded manually.
 * [Uninstalling](#unstalling-sve)
   1. [Remove Main Mod](#remove-main-mod)
   2. [Remove Optional Files](#remove-optional-files)
-  3. [Reset Content Files](#reset-content-files)
-  4. [Optional: Remove other mods](#remove-other-mods)
+  3. [Optional: Remove other mods](#remove-other-mods)
 
 * [Clean up your save](#clean-up-your-save)
 
