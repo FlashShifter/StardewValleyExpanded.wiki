@@ -8,6 +8,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   2. [Main Mod](#main-mod)
 * [Optional Files](#optional-files)
   * [Immersive Farm 2 Remastered](#immersive-farm-2-remastered)
+  * [CJB Cheats Menu warps](#cjb-cheats-menu-warps)
 * [Prepare an Existing Save](#prepare-an-existing-save)
 * [Updating SVE](#updating-sve)
 
@@ -48,6 +49,13 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 **After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
 <p align="center">
 <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/dhD4x2z.png" width="315px">
+
+### CJB Cheats Menu warps
+If you use [CJB Cheats Menu](https://www.nexusmods.com/stardewvalley/mods/4), you can change its warps to match SVE:
+
+1. Download ['CJB Cheats Menu - SVE Warps' under Miscellaneous Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files). (Download this manually, not through a mod manager if you're using one.)
+2. Unzip the download.
+3. Replace CJB Cheats Menu's `assets/warps.json` file with the one in the download.
 
 ## Prepare an existing save
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
