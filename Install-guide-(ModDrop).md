@@ -4,7 +4,7 @@ This page helps install Stardew Valley Expanded using the [ModDrop mod manager](
 
 ## Before you start
 Be aware of the following:
-1. **ModDrop installation is easier but currently only supports Windows. For Linux/Mac, see the [[manual install instructions|install guide]].
+1. **ModDrop installation is easier but currently only supports Windows.** For Linux/Mac, see the [[manual install instructions|install guide]].
 2. **Follow the entire guide, read each step carefully, and do them in the exact order shown.** Doing the steps in the wrong order or skipping steps is the most common reason problems occur.
 3. **Don't use any mods that edit map layouts.** Many of these will not be compatible.  For more information, see the [[Troubleshooting section|troubleshooting]].
 
