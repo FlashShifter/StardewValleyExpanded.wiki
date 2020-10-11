@@ -11,7 +11,7 @@ Be aware of the following:
 ## Part I: Install Prerequisites
 1. [Install ModDrop](https://www.moddrop.com) and launch it.
 3. If you already have mods installed, click _Advanced Tools > Import From Folder_ to import them. You can also use this feature to import mods from other mod managers.
-4. From within ModDrop, visit the "_Browse Page_" page and select "_ModPacks_", then search for "_Flashshifter_". Now hover over "**Stardew Valley Expanded ModPack**" and click "_Subscribe_" then "_Install_". Or if you would like to use _Remastered Immersive Farm 2 map_ with Stardew Valley Expanded, subscribe and install "**Stardew Valley Expanded with Immersive Farm 2 Remastered Mod Pack**". 
+4. From within ModDrop, visit the "_Browse Page_" page and select "_ModPacks_", then search for "_Flashshifter_". Now hover over "**Stardew Valley Expanded ModPack**" and click "_Subscribe_" then "_Install_". Or if you would like to use _Remastered Immersive Farm 2 map_ with Stardew Valley Expanded, subscribe and install "**Stardew Valley Expanded with Immersive Farm 2 Remastered ModPack**". 
 4. Follow ModDrop's prompts to Install [SMAPI](https://smapi.io/). Occasionally SMAPI will have an update and ModDrop will display an "_Update_" button in the top right of your library, which you can select to automatically update SMAPI. It is recommended you install SMAPI updates whenever they become available.
 5. You may see a _Conflicts detected!_ screen. Resolve all conflicts by choosing Immersive Farm 2 (if available) else Stardew Valley Expanded.
 
