@@ -28,7 +28,7 @@ Be aware of the following:
 
 * [ ] [Eemie's Map Recolour For CP](https://www.moddrop.com/stardew-valley/mods/580620-eemies-just-a-new-map-recolour-content-patcher-edition) (if you want to use eemie's recolor) or [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
 
-* [ ] [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu) and [CJB Cheats Warps](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu) (EDIT ME). Be sure to install _CJB Cheats Warps_ after installing _CJB Cheats Menu_ or the warps won't match SVE. 
+* [ ] [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu) and [CJB Cheats Warps](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu). Be sure to install _CJB Cheats Warps_ after installing _CJB Cheats Menu_ or the warps won't match SVE. 
 
 ## Part III: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
