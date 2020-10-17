@@ -43,7 +43,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 ### Immersive Farm 2 Remastered
 If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
 1. Download ['Immersive Farm 2 Remastered' under Main Files](https://www.moddrop.com/stardew-valley/mods/833727-immersive-farm-2-remastered). (Download this manually, not through a mod manager if you're using one.)
-2. Drag the `[CP] Immersive Farm 2 Remastered`, `[FTM] Immersive Farm 2 Remastered` and the `[TMX] Immersive Farm 2 Remastered` folders into your Mods folder. You need **all** of these folders installed!
+2. Drag the `Immersive Farm 2 Remastered` folder into your Mods folder.
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
 **After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
@@ -63,7 +63,7 @@ If you're starting a new save (recommended), you're done! You can skip this sect
 1. Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715). See the mod description for instructions on opening the menu.  Reset all trees and bushes using the mod. If you skip this step, bushes will be all over the place and won't make sense.
 2. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
 
-Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
+Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.moddrop.com/stardew-valley/mods/741893-cjb-item-spawner) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
 
 ## Updating SVE
 If updating to 1.10+, please remove all previous SVE files and follow the updated install guide.  Many files were changed and a new cleaner structure was introduced.
