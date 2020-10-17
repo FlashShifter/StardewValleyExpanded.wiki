@@ -48,7 +48,7 @@ If you want to use Immersive Farm 2 Remastered (a new farm that replaces the sta
 
 **After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
 <p align="center">
-<img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/dhD4x2z.png" width="315px">
+<img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/kSiTkfL.png" width="315px">
 
 ### CJB Cheats Menu warps
 If you use [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu), you can change its warps to match SVE:
