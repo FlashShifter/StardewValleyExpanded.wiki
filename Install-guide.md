@@ -21,6 +21,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [PyTK - Platonymous Toolkit](https://www.moddrop.com/stardew-valley/mods/793815-pytk-platonymous-toolkit)
    * [ ] [Spacecore](https://www.moddrop.com/stardew-valley/mods/136998-spacecore)
    * [ ] [Json Assets](https://www.moddrop.com/stardew-valley/mods/399895-json-assets)
+   * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
    * [ ] [Farm Type Manager](https://www.moddrop.com/stardew-valley/mods/598755-farm-type-manager-ftm)
    * [ ] [Winter Grass](https://www.moddrop.com/stardew-valley/mods/833542-winter-grass)
 
