@@ -16,14 +16,14 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 ### Required Mods
 1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
-   * [ ] [Content Patcher](https://www.moddrop.com/stardew-valley/mods/470174-content-patcher)
-   * [ ] [TMXLoader](https://www.moddrop.com/stardew-valley/mods/771913-tmxl-map-toolkit)
-   * [ ] [PyTK - Platonymous Toolkit](https://www.moddrop.com/stardew-valley/mods/793815-pytk-platonymous-toolkit)
-   * [ ] [Spacecore](https://www.moddrop.com/stardew-valley/mods/136998-spacecore)
-   * [ ] [Json Assets](https://www.moddrop.com/stardew-valley/mods/399895-json-assets)
+   * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
+   * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
+   * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
+   * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
+   * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
    * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
-   * [ ] [Farm Type Manager](https://www.moddrop.com/stardew-valley/mods/598755-farm-type-manager-ftm)
-   * [ ] [Winter Grass](https://www.moddrop.com/stardew-valley/mods/833542-winter-grass)
+   * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
+   * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
 <p align="center">
