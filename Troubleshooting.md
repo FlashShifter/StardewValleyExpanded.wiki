@@ -23,14 +23,6 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
   * [My game or save won't load](#my-game-or-save-wont-load)
 * [Ask for help](#ask-for-help)
 
-## Basics
-### Known bugs
-* Crops aren't watered by rain in the eastern town crop field.
-* Farmhands during multiplayer can't see custom NPCs at festivals.
-* Farmhands marrying a custom character crashes the game.
-* The summit doesn't render correctly on the Android platform.
-* SVE spouse rooms are a black void on the Android platform.
-
 ### Incompatible mods
 **Mods that replace or move major features of any of these maps are incompatible:**
 
@@ -97,21 +89,6 @@ Check if you are using a mod that modifies the `houses` file, like a seasonal bu
 
 For HD Sprites, you can open its `config.json` and disable its `houses` edit from there. 
 
-### Greenhouse doesn't get repaired (IF2R)
-Make sure you've installed all three parts of the IF2R download, not just one folder. If any player is missing the `[TMX] Immersive Farm 2 Remastered` pack, the greenhouse won't work for them.
-
-### Custom greenhouse interiors/exteriors (IF2R)
-
-IF2R can now use custom greenhouse interiors and exteriors! They need to be installed in a specific way in order to be compatible. 
-
-To use a new greenhouse interior, download the map you want to use and copy its map file (`.tbin`) and associated tilesheets (`.png`) to the `[CP] Immersive  Farm 2 Remastered/overrides` folder. The map file needs to be named Greenhouse.tbin -- if it's not called that already, rename it! It should look something like this:
-![For DaisyNiko's Oasis Greenhouse](https://cdn.discordapp.com/attachments/156109690059751424/592795443411550208/greenhouseoverride.png)
-
-That's it! Don't install the rest of the downloaded greenhouse mod, or you'll get errors about more than one more trying to load the greenhouse. Just copy those files into IF2R's overrides folder and leave the rest out.
-
-Similar to the above, you need `spring_houses.png`, `summer_houses.png`, `fall_houses.png`, and `winter_houses.png` in the overrides folder to use a custom greenhouse appearance. Just rename the files you have if necessary. (If this doesn't work, check the `[CP] Immersive Farm 2 Remastered/assets` folder for seasonal houses pngs and remove them. These are extra and should be removed in later versions.)
-
-**Note**: Seasonal greenhouse *maps* are not currently supported by this method. To use a seasonal greenhouse map like Spacious Greenhouse, or Pookachu's Seasonal Greenhouse, you'll also need to overwrite the `content.json` in the `[CP] Immersive Farm 2 Remastered` folder [with this one](https://cdn.discordapp.com/attachments/340622032456777731/675378021389041682/content.json). Naming scheme is `greenhouse_spring.tbin`, `greenhouse_summer.tbin`, etc.
 
 ### My mini map is the same
 NPC Map Locations is required for the mini/world map.  There are two versions of this mod, make sure to grab the one labeled `SVE Edition`.  Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
