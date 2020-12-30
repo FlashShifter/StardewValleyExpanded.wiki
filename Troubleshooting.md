@@ -68,28 +68,6 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 ### Strings/StringsFromMaps when inspecting
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
 
-### Warp Problems with Forest and Bus Stop (IF2R)
-For warps from the Forest and BusStop, check that your version of Immersive Farm 2 Remastered is version 1.1.4 or higher. It should have a [TMX] Immersive Farm 2 Remastered folder in addition to the [CP] and [FTM] folders. If you use SaveAnywhere or cheat mods to visit other maps without leaving the farmhouse normally, the warps will not be updated until the first time you enter the farm map.
-
-For warps from the Wizard's tower, make sure you are not using a mod with conflicting maps. Multiple mods trying to load the same map make neither load, which in addition to dumping you in the water can lock up the game when scripted content tries to path NPCs or the player into areas that don't exist. 
-
-### Double greenhouses (greenhouse drawn in default location in the water) (IF2R)
-Check if you are using a mod that modifies the `houses` file, like a seasonal buildings mod, or HD Sprites. If you're using a buildings mod that is overriding IF2R's "blanking" of the greenhouse, you can open `[CP] Immersive Farm 2 Remastered/manifest.json` in a text editor and add an optional dependency on that mod. For example, adding a dependency on Elle's Seasonal Buildings to make sure IF2R goes last:
-
-```
-"Dependencies": [
-   {
-      "UniqueID": "Elle.SeasonalBuildings",
-      "IsRequired": false
-   }
-]
-```
-
-(This shouldn't actually be necessary for Elle's buildings, just an example.) You can find the UniqueID of the mod you want to load after by opening its `manifest.json` in its own mod folder, and checking the `UniqueID` field there.
-
-For HD Sprites, you can open its `config.json` and disable its `houses` edit from there. 
-
-
 ### My mini map is the same
 NPC Map Locations is required for the mini/world map.  There are two versions of this mod, make sure to grab the one labeled `SVE Edition`.  Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
