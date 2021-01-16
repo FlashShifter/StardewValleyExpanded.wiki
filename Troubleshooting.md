@@ -32,8 +32,6 @@ Minor edits may or may not work, depending on what they change - SVE's events ar
 
 * _Stardew Valley Reimagined_: Edits many of the same vanilla exterior maps SVE also changes.
 
-* _HD Sprites_: Causes load issues and texture glitches.
-
 * _Save Anywhere_: Prevents SVE characters from moving.
 
 * _Farmhouse Redone_: Causes a crash in the farmhouse.
