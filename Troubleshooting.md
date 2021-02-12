@@ -51,7 +51,7 @@ That happens when maps are changed mid-save - see [Prepare an existing save](htt
 Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715) and follow the documentation on how to reset bushes/debris/trees. This happens when SVE isn't installed correctly, conflicting mods are loading the town map, or SVE is being installed on a preexisting save.
 
 ### Gunther isn't giving me the Sewer Key
-In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 5 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
+In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 2 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
 
 ### Conflicts with other mods that change maps, maps loaded twice
 SVE replaces nearly every map in the game, and will revert changes made by maps Loaded with Content Patcher. If another mod also Loads the same map, neither will work. See the included Installation Guide for how to enable compatibility with supported mods.
