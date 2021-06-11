@@ -27,15 +27,6 @@ This page helps with common issues. See [[Home]] for the install guide, FAQs, et
 
 Minor edits may or may not work, depending on what they change - SVE's events are scripted around its own maps, and mods that change them may cause issues you won't see until later. 
 
-**Incompatible Mods:**
-* _Karmylla's Immersive Maps_: KIM edits the town and all interior maps. Since SVE no longer uses it, they aren't compatible with one another.
-
-* _Stardew Valley Reimagined_: Edits many of the same vanilla exterior maps SVE also changes.
-
-* _Save Anywhere_: Prevents SVE characters from moving.
-
-* _Farmhouse Redone_: Causes a crash in the farmhouse.
-
 ### Recheck install instructions, update required mods
 If something went wrong, _make sure you follow the [[install guide]] exactly._ This mod is complex and needs to be installed in a very specific way.
 
@@ -46,9 +37,6 @@ The `Stardew Valley Expanded` folder doesn't itself go into Mods - it has folder
 
 ### Trees/debris/grass/bushes in wrong spots
 That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. 
-
-### A bush is blocking the Adventurer's Guild
-Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715) and follow the documentation on how to reset bushes/debris/trees. This happens when SVE isn't installed correctly, conflicting mods are loading the town map, or SVE is being installed on a preexisting save.
 
 ### Gunther isn't giving me the Sewer Key
 In SVE, Gunther no longer rewards the player the key for donating 60 artifacts to the museum (there is a different reward now). Marlon now gives players the sewer key. Players must now reach 2 hearts with Marlon and have reached the bottom of the mines to obtain the sewer key. Enter the Adventurer's Guild when these conditions are met.
@@ -62,13 +50,11 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
 
 ### My mini map is the same
-NPC Map Locations is required for the mini/world map.  There are two versions of this mod, make sure to grab the one labeled `SVE Edition`.  Make sure it's installed, and that the folder name is `NPCMapLocationsSVE`. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
+NPC Map Locations is required for the mini/world map. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
 ### My game or save won't load
 
 Check that you aren't using map mods that are incompatible with SVE or that might cause SVE's maps not to load. The custom NPCs need to be able to path to the custom locations, and the game can crash if they no longer have any way of getting there.
-
-In older versions, the Grampleton Fields add-on pack was a common cause of infinite loading and lag. It's no longer available on the Nexus page, and removing it if still installed may help. Uninstalling NPCs may cause unpredictable behaviour, but SMAPI versions 3.0 and up should strip them out of your save automatically if needed.
 
 ## Ask for help
 If you already rechecked the [[install guide]] and none of the above helped, you can ask for help on the [mod page](https://www.nexusmods.com/stardewvalley/mods/3753?tab=posts), the [SVE subreddit](https://www.reddit.com/r/StardewValleyExpanded/) or [#modding on the Stardew Valley Discord](https://stardewvalleywiki.com/Modding:Community). **Make sure to include a description of the issue, and [a link to your SMAPI log](https://smapi.io/log).**
