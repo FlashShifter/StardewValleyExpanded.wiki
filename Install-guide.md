@@ -50,7 +50,7 @@ You can change your farm layout by installing [Grandpa's Farm](https://stardew-v
 
 ### Grampleton Fields
 You can add a huge farmable field to the game, located east of Shearwater Bridge. View the full map [here](https://stardew-valley-expanded.fandom.com/wiki/Grampleton_Fields). Warning: It's a very large map and can cause extended loading times. A strong computer is recommended to run this map.
-1. Download `Grampleton Fields` under Main Files.
+1. Download `Grampleton Fields` under Miscellaneous files.
 2. Drag the `Grampleton Fields` folder into your Mods folder.
 
 ### CJB Cheats Menu warps
