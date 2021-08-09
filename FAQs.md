@@ -16,7 +16,7 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
 * [Something went wrong!](#something-went-wrong)
 
 ### Do I have to start a new save? 
-## Starting a new save is highly recommended. Playing on an already existing save will cause a lot of bugs. SVE is recommended for players who have thoroughly played Stardew Valley without it and are looking to feel like they're experiencing it for the first time all over again.
+Starting a new save is highly recommended. Playing on an already existing save will cause a lot of bugs. SVE is recommended for players who have thoroughly played Stardew Valley without it and are looking to feel like they're experiencing it for the first time all over again.
 
 Crimson Badlands Cart is gone? 
 As of ver. 1.13+ The Crimson Badlands has moved to the continent of Galdora and has nothing to do with the Desert anymore, to get there, you must finish the Enchanted Grove Quest
