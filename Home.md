@@ -1,7 +1,7 @@
 **[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753?tab=description)** adds 26 new locations, 12 new fully fledged NPCs, 150 new character events, over 800 location messages, a new village, reimagined maps and festivals (all maps), an immersive farm, a world map reflecting all changes, and many miscellaneous additions. This is a big mod though, so something might go wrong sometimes. This wiki is here to help!
 
 ## Getting started
-* [[Manual install guide|Install guide]] or [[ModDrop install guide (Recommended)|Install guide (ModDrop)]]
+* [[Manual install guide|Install guide]] or [[ModDrop install guide|Install guide (ModDrop)]]
 * [[FAQs]]
 * [[Troubleshooting]]
 
