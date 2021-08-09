@@ -54,7 +54,7 @@ You can add a huge farmable field to the game, located east of Shearwater Bridge
 2. Drag the `Grampleton Fields` folder into your Mods folder.
 
 ### CJB Cheats Menu warps
-If you use [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu), you can change its warps to match SVE:
+If you use [CJB Cheats Menu](https://www.nexusmods.com/stardewvalley/mods/4), you can change its warps to match SVE:
 
 1. Download ['CJB Cheats Menu - SVE Warps' under Miscellaneous Files](https://www.nexusmods.com/stardewvalley/mods/3753?tab=files). (Download this manually, not through a mod manager if you're using one.)
 2. Unzip the download.
