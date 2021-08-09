@@ -4,10 +4,9 @@
 * [[Manual install guide|Install guide]] or [[ModDrop install guide|Install guide (ModDrop)]]
 * [[FAQs]]
 * [[Troubleshooting]]
-* [Stardew Valley Expanded Wikipedia](https://stardew-valley-expanded.fandom.com/wiki/Stardew_Valley_Expanded_Wiki)
 
 ## Content
-_TODO_
+* [Stardew Valley Expanded Wikipedia](https://stardew-valley-expanded.fandom.com/wiki/Stardew_Valley_Expanded_Wiki)
 
 ## Uninstall
 * [[Uninstall SVE|Uninstall guide]]
