@@ -47,9 +47,10 @@ You can change your farm layout by installing Grandpa's Farm or IF2R. They are n
 2. Drag the `Immersive Farm 2 Remastered` or `Grandpa's Farm` folder into your Mods folder.
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
-**After installing Grandpa's Farm for example, your Mods folder should look like this:**
-<p align="center">
-<img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/kSiTkfL.png" width="315px">
+### Grampleton Fields
+You can add a huge farmable field to the game, located east of Shearwater Bridge. Warning: It's a very large map and can cause extended loading times. A strong computer is recommended to run this map.
+1. Download `Grampleton Fields` under Main Files.
+2. Drag the `Grampleton Fields` folder into your Mods folder.
 
 ### CJB Cheats Menu warps
 If you use [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu), you can change its warps to match SVE:
