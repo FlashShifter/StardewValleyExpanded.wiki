@@ -8,6 +8,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
   2. [Main Mod](#main-mod)
 * [Optional Files](#optional-files)
   * [Grandpa's Farm and Immersive Farm 2 Remastered](#grandpa's-farm-and-immersive-farm-2-remastered-(IF2R))
+  * [Grampleton Fields](#grampleton-fields)
   * [CJB Cheats Menu warps](#cjb-cheats-menu-warps)
 * [Prepare an Existing Save](#prepare-an-existing-save)
 * [Updating SVE](#updating-sve)
