@@ -13,7 +13,7 @@ Some players experience excessive loading times for SVE. It may be caused by hav
 Pink Catalogue/Ledger on a stand in the room on the left (Craftroom) in her house.
 
 ### How do I get the sewer key? 
-2 Hears with Marlon within the first year or in year 2+.
+2 Hears with Marlon within the first year or clear the mines in year 2+.
 
 ### What's up with the third unusable arcade machine in the saloon? 
 It's an arcade machine used for character schedules, such as Alex and Haley's "hang out" schedule in the arcade.
