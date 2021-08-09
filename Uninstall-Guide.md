@@ -12,31 +12,30 @@ This page helps uninstall Stardew Valley Expanded manually.
 
 ## Uninstalling SVE
 ### Remove Main Mod
-Delete these folders in your Mods folder:
-* [ ] (Stardew Valley Expanded)
-* [ ] [CM] Stardew Valley Expanded
-* [ ] [JA] Stardew Valley Extended
-* [ ] [FTM] Stardew Valley Expanded
-* [ ] [TMX] Stardew Valley Expanded
+Delete this folder in your Mods directory:
 * [ ] Stardew Valley Expanded
 
 ### Remove Optional Files
-If you've installed Immersive Farm 2 Remastered and/or Grampleton Fields, remove the following folders:
-* [ ] [CP] Immersive Farm 2 Remastered
-* [ ] [FTM] Stardew Valley Expanded
-* [ ] [TMX] Immersive Farm 2 Remastered
-* [ ] [TMX] Grampleton Fields
+If you've installed any of the SVE optional files, remove the following folders:
+* [ ] Immersive Farm 2 Remastered
+* [ ] Grandpa's Farm
+* [ ] Grampleton Fields
 
 ### Remove other mods
 (optional) Delete these folders in your Mods folder if desired.  You may also [uninstall SMAPI](https://stardewvalleywiki.com/Modding:Installing_SMAPI_on_Windows#Uninstall) if you wish to completely remove mods.
  
 **Note: These mods can be useful outside of SVE.  Many of them are frameworks used by other mods!**
 * [ ] Content Patcher
+* [ ] Farm Type Manager
+* [ ] Expanded Preconditions Utility
 * [ ] TMXL
+* [ ] Json Assets
+* [ ] SpaceCore
 * [ ] PyTK - Platonymous Toolkit
 * [ ] Custom NPC Fixes
-* [ ] Farm Type Manager
-* [ ] Winter Grass
+* [ ] Custom Music
+* [ ] Custom NPC Exclusions
+
 
 ## Clean up your save
 If you are continuing the save file you used for SVE, you many need to do one or more of the steps below.
