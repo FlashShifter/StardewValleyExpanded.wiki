@@ -28,7 +28,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://i.lensdump.com/i/ZoeXbk.png">
+  <img alt="No trailing numbers and no folders in folders" src="https://i.lensdump.com/i/ZoeXbk.png">
 </p>
 
 ### Main Mod
@@ -69,4 +69,4 @@ If you're starting a new save (recommended), you're done! You can skip this sect
 Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.moddrop.com/stardew-valley/mods/741893-cjb-item-spawner) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
 
 ## Updating SVE
-If updating to 1.10+, please remove all previous SVE files and follow the updated install guide.  Many files were changed and a new cleaner structure was introduced.
+Remove all old files in your mods directory and install the new files as explained here on this page.
