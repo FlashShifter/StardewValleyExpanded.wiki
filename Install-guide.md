@@ -43,8 +43,8 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 ## Optional Files
 ### Grandpa's Farm and Immersive Farm 2 Remastered (IF2R)
 You can change your farm layout by installing Grandpa's Farm or IF2R. They are new farm maps that replace the standard layout. Only one can be installed at a time, so you'll need to choose which one will compliment your play style:
-1. Download 'Immersive Farm 2 Remastered' or 'Grandpa's Farm' under Main Files
-2. Drag the `Immersive Farm 2 Remastered` or 'Grandpa's Farm' folder into your Mods folder.
+1. Download `Immersive Farm 2 Remastered` or `Grandpa's Farm` under Main Files
+2. Drag the `Immersive Farm 2 Remastered` or `Grandpa's Farm` folder into your Mods folder.
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
 **After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
