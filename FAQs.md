@@ -15,12 +15,42 @@ This page answers some common questions about Stardew Valley Expanded (SVE).
   * [I have some suggestions!](#i-have-some-suggestions)
 * [Something went wrong!](#something-went-wrong)
 
-## General
-### How do I install SVE?
-See the [[install guide]].
+###Do I have to start a new save? 
+##Starting a new save is highly recommended. Playing on an already existing save will cause a lot of bugs. SVE is recommended for players who have thoroughly played Stardew Valley without it and are looking to feel like they're experiencing it for the first time all over again.
 
-### Does SVE work in multiplayer?
-Yes!
+Crimson Badlands Cart is gone? 
+As of ver. 1.13+ The Crimson Badlands has moved to the continent of Galdora and has nothing to do with the Desert anymore, to get there, you must finish the Enchanted Grove Quest
 
-### Can you make SVE compatible with mod X?
-Any mod author is free to reach out to me (FlashShifter) so we can coordinate compatibility patches. 
+How do I start the Enchanted Grove Quest? To start this quest you must have obtained the Galaxy Sword, Finished the CC, Met Alesia at the AG & Completed the GI Volcano Dungeon
+
+Where are the sand dragon bones? 
+South-Eastern Corner of the desert.
+
+How do I get the sewer key? 
+2 Hears with Marlon within the first year or in year 2+.
+
+Where is Sophia's shop? 
+Pink Catalogue/Ledger on a stand in the room on the left (Craftoom) in her house.
+
+Where are the Junimo Woods and Sprite Spring ? 
+The Junimo Woods are through a warp in the southwest of Cindersap Forest. The warp will not appear until you've completed the community center. Sprite Spring is through a secret entrance in the southeast of Forest West and cannot be accessed until you've completed the Magic Ink quest.
+
+How do I trigger the new events? 
+All event requirements are available here: https://stardew-valley-expanded.fandom.com/wiki/Events
+
+Why is my map still the default? 
+Are you using a recolor mod? Recolor mods replace the map. You'll need to see if there's a config file in that mod's folder to turn off the recolor.
+
+How do I start the Aurora Vineyard questline? 
+You need to have completed the community center, played past spring of year 2, and entered the Junimo Woods at least once. Note that the Junimo Woods, where the maze is, are not the same thing as the Secret Woods, where the hardwood spawns are.
+
+What's up with the third unusable arcade machine in the saloon? 
+It's an arcade machine used for character schedules, such as Alex and Haley's "hang out" schedule in the arcade.
+
+Why is my game stuck on the loading screen? 
+Some players experience excessive loading times for SVE. It may be caused by having a lot of extra mods downloaded, or having a lower-end computer. You can wait for Stardew Valley to load while doing other things on your computer, or you can remove SVE and other heavy mods if you don't have the patience to wait.
+
+Can farmhands marry SVE NPCs? Farmhands can marry SVE NPCs, as of version 1.12!
+
+My question wasn't answered and I need help!
+Join the Stardew Valley Discord server for assistance! We'd love you help out.
