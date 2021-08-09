@@ -28,7 +28,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
 <p align="center">
-  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://cdn.discordapp.com/attachments/340622032456777731/660999056767844374/1229beforesve.jpg">
+  <img alt="No trailing numbers, no folders in folders, and NPC Map Locations and Karmylla's are both the SVE version." src="https://i.lensdump.com/i/ZoeXbk.png">
 </p>
 
 ### Main Mod
