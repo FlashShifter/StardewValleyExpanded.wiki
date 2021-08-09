@@ -41,10 +41,10 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 </p>
 
 ## Optional Files
-### Immersive Farm 2 Remastered
-If you want to use Immersive Farm 2 Remastered (a new farm that replaces the standard layout):
-1. Download ['Immersive Farm 2 Remastered' under Main Files](https://www.moddrop.com/stardew-valley/mods/833727-immersive-farm-2-remastered). (Download this manually, not through a mod manager if you're using one.)
-2. Drag the `Immersive Farm 2 Remastered` folder into your Mods folder.
+### Grandpa's Farm and Immersive Farm 2 Remastered (IF2R)
+You can change your farm layout by installing Grandpa's Farm or IF2R. They are new farm maps that replace the standard layout. Only one can be installed at a time, so you'll need to choose which one will compliment your play style:
+1. Download 'Immersive Farm 2 Remastered' or 'Grandpa's Farm' under Main Files
+2. Drag the `Immersive Farm 2 Remastered` or 'Grandpa's Farm' folder into your Mods folder.
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
 **After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
