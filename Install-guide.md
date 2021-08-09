@@ -64,9 +64,9 @@ If you use [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-
 If you're starting a new save (recommended), you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
 1. Install [Reset Terrain Features](https://www.nexusmods.com/stardewvalley/mods/4715). See the mod description for instructions on opening the menu.  Reset all trees and bushes using the mod. If you skip this step, bushes will be all over the place and won't make sense.
-2. You may need a no clip mod such as [Passable Objects](https://www.nexusmods.com/stardewvalley/mods/2329) to reach anything remaining that is otherwise inaccessible. 
+2. You may need [No Clip](https://www.nexusmods.com/stardewvalley/mods/3900) to reach anything remaining that is otherwise inaccessible. 
 
-Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.moddrop.com/stardew-valley/mods/741893-cjb-item-spawner) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
+Known issue: grass will never spawn outside the farm on existing saves. There's currently no fix for this, but you can use [Time Freeze](https://www.nexusmods.com/stardewvalley/mods/973) and [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) to place grass manually. If you don't mind grass not spawning outside the farm, you can just ignore this.
 
 ## Updating SVE
 Remove all old files in your mods directory and install the new files as explained here on this page.
