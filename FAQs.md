@@ -34,13 +34,16 @@ It's an arcade machine used for character schedules, such as Alex and Haley's "h
 South-Eastern Corner of the desert.
 
 ### Crimson Badlands Cart is gone? 
-As of ver. 1.13+ The Crimson Badlands has moved to the continent of Galdora and has nothing to do with the Calico Desert anymore. To get there, you must finish the Enchanted Grove Questline.
+As of ver. 1.13+ The Crimson Badlands has moved to the continent of Galdora and has nothing to do with the Calico Desert anymore. To get there, you must finish the [Enchanted Grove Questline](https://stardew-valley-expanded.fandom.com/wiki/Enchanted_Grove).
 
-### Where are the Junimo Woods and Sprite Spring ? 
-The Junimo Woods are through a warp in the southwest of Cindersap Forest. The warp will not appear until you've completed the community center. Sprite Spring is through a secret entrance in the southeast of Forest West and cannot be accessed until you've completed the Magic Ink quest.
+### Where are the Junimo Woods? 
+The [Junimo Woods](https://stardew-valley-expanded.fandom.com/wiki/Junimo_Woods) are through a warp in the southwest of Cindersap Forest. The warp will not appear until you've completed the community center. 
+
+### Where is Sprite Spring?
+[Sprite Spring](https://stardew-valley-expanded.fandom.com/wiki/Sprite_Spring) is through a secret entrance in the southeast of Forest West and cannot be accessed until you've completed the Magic Ink quest.
 
 ### How do I trigger the new events? 
-All event requirements are available here: https://stardew-valley-expanded.fandom.com/wiki/Events
+All event requirements are available [here](https://stardew-valley-expanded.fandom.com/wiki/Events).
 
 ### Why is my map still the default? 
 Are you using a recolor mod? Recolor mods replace the map. You'll need to see if there's a config file in that mod's folder to turn off the recolor.
