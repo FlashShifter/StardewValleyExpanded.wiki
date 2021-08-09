@@ -33,7 +33,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 ### Main Mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).  Open the Mods folder inside there.
-2. [Download this mod from ModDrop](https://www.moddrop.com/stardew-valley/mods/833179-stardew-valley-expanded).
+2. [Download this mod from ModDrop](https://www.nexusmods.com/stardewvalley/mods/3753).
 3. **Open the downloaded folder before moving it to Mods.** The download contains many folders. Copy **all** of those folders into your Mods folder.
 
 **After installing the main SVE mod, your Mods folder should look like this:**
