@@ -43,4 +43,4 @@ You need to have completed the community center, played past spring of year 2, a
 Farmhands can marry SVE NPCs, as of version 1.12!
 
 ### My question wasn't answered and I need help!
-Join the Stardew Valley Discord server for assistance! We'd love you help out.
+Join the Stardew Valley Expanded [Discord Server](https://discord.com/invite/vMmNjF9) for assistance! We'd love you help out.
