@@ -47,7 +47,7 @@ You can change your farm layout by installing Grandpa's Farm or IF2R. They are n
 2. Drag the `Immersive Farm 2 Remastered` or `Grandpa's Farm` folder into your Mods folder.
 3. STANDARD FARM must be selected upon start of a new save file for this map to load.
 
-**After installing Immersive Farm 2 Remastered, your Mods folder should look like this:**
+**After installing Immersive Farm 2 Remastered for example, your Mods folder should look like this:**
 <p align="center">
 <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.imgur.com/kSiTkfL.png" width="315px">
 
