@@ -49,7 +49,7 @@ SVE replaces nearly every map in the game, and will revert changes made by maps 
 Something has gone wrong with the main SVE installation. Make sure that you installed the main SVE download from its Nexus page, and that you have a folder called `[CP] Stardew Valley Expanded` in your Mods folder (not `Mods/Mods` or `Mods/Stardew Valley Expanded/Mods`). Check that you have TMXLoader and PyTK installed, and that Content Patcher is up to date.
 
 ### My mini map is the same
-NPC Map Locations is required for the mini/world map. If NPC Map Locations itself is working but your world map is vanilla, you may be using a mod that tries to load the same map, such as an older recolor. These can sometimes be disabled in the mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
+You may be using a mod that tries to load the same map, such as a recolor mod. These can sometimes be disabled in the recolor mod config, while other mods may require editing the content.json to remove the relevant patch. A [SMAPI log](https://log.smapi.io) will help identify the mod in question. 
 
 ### My game or save won't load
 
