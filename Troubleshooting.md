@@ -32,7 +32,7 @@ If something went wrong, _make sure you follow the [[install guide]] exactly._ T
 ## Common issues
 ### ...contains files, but none of them are manifest.json
 
-The `Stardew Valley Expanded` folder doesn't itself go into Mods - it has folders *inside* it that need to be opened. Double-check the install guide and compare how your Mods folder looks to the screenshots. Once everyone is moved out of this folder, it can be removed entirely.
+This is the result of incorrectly installing SVE. Double-check the install guide and compare how your Mods folder looks to the screenshots.
 
 ### Trees/debris/grass/bushes in wrong spots
 That happens when maps are changed mid-save - see [Prepare an existing save](https://github.com/FlashShifter/StardewValleyExpanded/wiki/Install-guide#prepare-an-existing-save) on the install guide for fixing them. 
