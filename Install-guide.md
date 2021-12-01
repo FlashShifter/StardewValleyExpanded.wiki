@@ -38,7 +38,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i1.lensdump.com/i/ZoeadK.png"
+  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i1.lensdump.com/i/gMEBeq.png"
 </p>
 
 ## Optional Files
