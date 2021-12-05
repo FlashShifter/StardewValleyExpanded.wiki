@@ -18,13 +18,14 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
-   * [ ] [TMXLoader](https://www.nexusmods.com/stardewvalley/mods/1820)
-   * [ ] [PyTK - Platonymous Toolkit](https://www.nexusmods.com/stardewvalley/mods/1726)
+   * [ ] [TMXLoader](https://forums.stardewvalley.net/threads/unofficial-mod-updates.2096/page-78#post-53000)
+   * [ ] [PyTK - Platonymous Toolkit](https://forums.stardewvalley.net/threads/unofficial-mod-updates.2096/page-78#post-53000)
    * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
    * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
    * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
+_Note: TMX Loader and PyTK, as of right now, require unofficial versions to run on the 1.5.5 update. These versions are perfectly safe and can be found in the hyperlinks above._
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
 <p align="center">
