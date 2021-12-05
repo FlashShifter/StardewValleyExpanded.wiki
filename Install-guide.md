@@ -25,6 +25,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [Winter Grass](https://www.nexusmods.com/stardewvalley/mods/1601)
+
 _Note: TMX Loader and PyTK, as of right now, require unofficial versions to run on the 1.5.5 update. These versions are perfectly safe and can be found in the hyperlinks above._
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
