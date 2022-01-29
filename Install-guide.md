@@ -25,7 +25,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
    * [ ] [SAAT - Audio API And Toolkit](https://www.nexusmods.com/stardewvalley/mods/10747)
-   * [ ] [Shop Tile Framework](hhttps://www.nexusmods.com/stardewvalley/mods/5005)
+   * [ ] [Shop Tile Framework](https://www.nexusmods.com/stardewvalley/mods/5005)
 
 **Your Mods folder should now look something like this, plus any additional mods you may have installed.**
 <p align="center">
