@@ -28,12 +28,11 @@ If you've installed any of the SVE optional files, remove the following folders:
 * [ ] Content Patcher
 * [ ] Farm Type Manager
 * [ ] Expanded Preconditions Utility
-* [ ] TMXL
 * [ ] Json Assets
 * [ ] SpaceCore
-* [ ] PyTK - Platonymous Toolkit
-* [ ] Custom NPC Fixes
-* [ ] Custom Music
+* [ ] Extra Map Layers
+* [ ] Shop Tile Framework
+* [ ] SAAT
 * [ ] Custom NPC Exclusions
 
 
