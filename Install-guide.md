@@ -27,7 +27,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
    * [ ] [SAAT - Audio API And Toolkit](https://www.nexusmods.com/stardewvalley/mods/10747)
    * [ ] [Shop Tile Framework](https://www.nexusmods.com/stardewvalley/mods/5005)
 
-**Your Mods folder (which you will have to create and drag into your Stardew Valley Folder) should now look something like this, plus any additional mods you may have installed. The photo below shows extra folders that are not part of this install including ConsoleCommands, ErrorHandler and SaveBackup.**
+**Your Mods folder (which SMAPI will create automatically) should now look something like this, plus any additional mods you may have installed. The photo below shows extra folders that are installed by SMAPI including ConsoleCommands, ErrorHandler and SaveBackup.**
 <p align="center">
   <img alt="No trailing numbers and no folders in folders" src="https://i.postimg.cc/yYpFRjZs/1.png">
 </p>
@@ -35,7 +35,7 @@ This page helps install Stardew Valley Expanded manually. See also [[install ins
 ### Main Mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).  Open the Mods folder inside there.
 2. [Download Stardew Valley Expanded from Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/3753).
-3. **Unzip the downloaded folder before moving it to Mods.** Make sure to move the unzipped folder into your mods folder. (If you do not have a mods folder already in Stardew_Valley\Content then drag the Mods folder you made into this location.)
+3. **Unzip the downloaded folder before moving it to Mods.** Make sure to move the unzipped folder into your mods folder. 
 
 **After installing the main SVE mod, your Mods folder should look like this:**
 <p align="center">
