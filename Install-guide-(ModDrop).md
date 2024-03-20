@@ -24,12 +24,6 @@ Be aware of the following:
 3. To install mod from [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods) with ModDrop, select the "_Install with Mod Manager_" option on the download page. If a mod doesn't include this option, download the mod's `.zip` files, and drag them onto the ModDrop window to add them to your library. 
 
 
-### Part III: Optional Mods
-
-* [ ] [Eemie's Map Recolour For CP](https://www.moddrop.com/stardew-valley/mods/580620-eemies-just-a-new-map-recolour-content-patcher-edition) (if you want to use eemie's recolor) or [Unofficial Starblue Valley Update﻿](https://stardewvalleywiki.com/Modding:Using_XNB_mods#Starblue_Valley) (if you want to use the Starblue Valley recolor)
-
-* [ ] [CJB Cheats Menu](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu) and [CJB Cheats Warps](https://www.moddrop.com/stardew-valley/mods/741872-cjb-cheats-menu). Be sure to install _CJB Cheats Warps_ after installing _CJB Cheats Menu_ or the warps won't match SVE. 
-
 ## Part III: prepare existing save
 If you're starting a new save, you're done! You can skip this section. ***Follow these steps if adding the mod with an existing save file.***
 
