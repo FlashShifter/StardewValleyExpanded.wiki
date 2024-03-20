@@ -17,25 +17,15 @@ Upon installing SMAPI the command console will spit out a code for steam users t
 
 ## Installing SVE
 ### Required Mods
-1. Install _all_ of these mods:
+1. Install these three mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
-
-**Your Mods folder (which SMAPI will create automatically) should now look something like this, plus any additional mods you may have installed. The photo below shows extra folders that are installed by SMAPI including ConsoleCommands, ErrorHandler and SaveBackup.**
-<p align="center">
-  <img alt="No trailing numbers and no folders in folders" src="https://i.postimg.cc/yYpFRjZs/1.png">
-</p>
 
 ### Main Mod
 1. Find [your game folder](https://stardewvalleywiki.com/Modding:Game_folder).  Open the Mods folder inside there.
 2. [Download Stardew Valley Expanded from Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/3753).
 3. **Unzip the downloaded folder before moving it to Mods.** Make sure to move the unzipped folder into your mods folder. 
-
-**After installing the main SVE mod, your Mods folder should look like this:**
-<p align="center">
-  <img alt="No 'Stardew Valley Expanded' folder, no 'Content' folder, no loose files laying around" src="https://i.postimg.cc/g2w3HhVR/2.png"
-</p>
 
 ## Optional Files
 ### Grandpa's Farm and Immersive Farm 2 Remastered (IF2R)
