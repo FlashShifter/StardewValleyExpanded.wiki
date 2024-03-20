@@ -27,14 +27,6 @@ If you've installed any of the SVE optional files, remove the following folders:
 **Note: These mods can be useful outside of SVE.  Many of them are frameworks used by other mods!**
 * [ ] Content Patcher
 * [ ] Farm Type Manager
-* [ ] Expanded Preconditions Utility
-* [ ] Json Assets
-* [ ] SpaceCore
-* [ ] Extra Map Layers
-* [ ] Shop Tile Framework
-* [ ] SAAT
-* [ ] Custom NPC Exclusions
-
 
 ## Clean up your save
 If you are continuing the save file you used for SVE, you many need to do one or more of the steps below.
