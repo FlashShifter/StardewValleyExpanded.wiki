@@ -20,14 +20,7 @@ Upon installing SMAPI the command console will spit out a code for steam users t
 1. Install _all_ of these mods:
    * [ ] [SMAPI](https://smapi.io/)
    * [ ] [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)
-   * [ ] [Extra Map Layers](https://www.nexusmods.com/stardewvalley/mods/9633)
-   * [ ] [Custom NPC Exclusions](https://www.nexusmods.com/stardewvalley/mods/7089)
-   * [ ] [Spacecore](https://www.nexusmods.com/stardewvalley/mods/1348)
-   * [ ] [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)
-   * [ ] [Expanded Preconditions Utility](https://www.nexusmods.com/stardewvalley/mods/6529)
    * [ ] [Farm Type Manager](https://www.nexusmods.com/stardewvalley/mods/3231)
-   * [ ] [SAAT - Audio API And Toolkit](https://www.nexusmods.com/stardewvalley/mods/10747)
-   * [ ] [Shop Tile Framework](https://www.nexusmods.com/stardewvalley/mods/5005)
 
 **Your Mods folder (which SMAPI will create automatically) should now look something like this, plus any additional mods you may have installed. The photo below shows extra folders that are installed by SMAPI including ConsoleCommands, ErrorHandler and SaveBackup.**
 <p align="center">
