@@ -6,7 +6,7 @@
 * [[Troubleshooting]]
 
 ## Content
-* [Stardew Valley Expanded Wikipedia](https://stardew-valley-expanded.fandom.com/wiki/Stardew_Valley_Expanded_Wiki)
+* [Stardew Valley Expanded Wiki](https://stardewvalleyexpanded.wiki.gg/wiki/Stardew_Valley_Expanded_Wiki)
 
 ## Uninstall
 * [[Uninstall SVE|Uninstall guide]]
