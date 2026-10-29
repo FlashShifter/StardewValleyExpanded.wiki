@@ -2,7 +2,7 @@
 
 This page helps install Stardew Valley Expanded manually. A new save is recommended.
 
-Upon installing SMAPI the command console will spit out a code for steam users to copy. Go into properties of Startdew Valley in Steam and paste this code into the Launch Options box.
+Upon installing SMAPI the command console will spit out a code for steam users to copy. Go into properties of Stardew Valley in Steam and paste this code into the Launch Options box.
 
 ## Contents
 * [Installing SVE](#installing-sve)
